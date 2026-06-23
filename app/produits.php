@@ -49,7 +49,7 @@
 								<img src="assets/images/content/gout-choco.png" class="gout-image" alt="Gout"
 									loading="lazy" />
 								<!-- <span class="tag-reputation badgep-5"></span> -->
-								<span class="tag py-2 px-2 d-block">Crème dessert</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Chocolat</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
@@ -72,7 +72,7 @@
 								<img src="assets/images/content/gout-choco.png" class="gout-image" alt="Gout"
 									loading="lazy" />
 								<!-- <span class="tag-reputation badgep-5"></span> -->
-								<span class="tag py-2 px-2 d-block">Crème dessert</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Chocolat Maxi</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
@@ -81,8 +81,6 @@
 						</div>
 					</div>
 				</div>
-
-
 				<div class="col col-md-4 mb-5">
 					<!--item-->
 					<div id="caramel" class="col my-3">
@@ -97,7 +95,7 @@
 								<img src="assets/images/content/gout-caramel.png" class="gout-image" alt="Gout"
 									loading="lazy" />
 								<!--span class="tag-reputation badgep-5"></span-->
-								<span class="tag py-2 px-2 d-block">Crème dessert</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Caramel</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
@@ -107,6 +105,32 @@
 					</div>
 					<!--item-->
 				</div>
+
+				<div class="col col-md-4 mb-5">
+					<!--item-->
+					<div id="caramel" class="col my-3">
+						<div class="product-choco position-relative px-3">
+							<a href="danette-caramel-maxi" class="stretched-link d-flex flex-column">
+								<span class="bg-pot-image-choco"></span>
+								<div class="box-bg-product-choco"></div>
+								<!--img src="assets/images/content/pot-caramel.png" class="pot-image d-block mx-lg-auto img-fluid m-l-5" alt="Danette" loading="lazy" /-->
+								<img src="assets/images/content/pot-caramel-3d-maxi.png"
+									class="pot-image w-75 mx-auto d-block mx-lg-auto img-fluid m-l-5" alt="Danette"
+									loading="lazy" />
+								<img src="assets/images/content/gout-caramel.png" class="gout-image" alt="Gout"
+									loading="lazy" />
+								<!--span class="tag-reputation badgep-5"></span-->
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
+								<span class="gout d-block">Caramel Maxi</span>
+								<span class="cta-detail d-block b-hover">
+									<i class="chevron-right"></i>
+								</span>
+							</a>
+						</div>
+					</div>
+					<!--item-->
+				</div>
+				
 				<div class="col col-md-4 mb-5">
 					<!--item-->
 					<div id="vanille" class="col my-3">
@@ -119,7 +143,7 @@
 								<img src="assets/images/content/img-gout-vanille.png" class="gout-image" alt="Gout"
 									loading="lazy" />
 								<!-- <span class="tag-reputation badgep-5"></span> -->
-								<span class="tag py-2 px-2 d-block">CRÈME DESSERT</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Vanille</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
@@ -129,8 +153,8 @@
 					</div>
 					<!--item-->
 				</div>
-
 				<div class="col col-md-4 mb-5">
+					<!--item-->
 					<div id="noisette" class="col my-3">
 						<div class="product-choco  banane position-relative px-3">
 							<a href="danette-noisette" class="stretched-link d-flex flex-column">
@@ -141,7 +165,7 @@
 								<img src="assets/images/content/img-gout-noisette.png" class="gout-image" alt="Gout"
 									loading="lazy" />
 								<!-- <span class="tag-reputation badgep-5"></span> -->
-								<span class="tag py-2 px-2 d-block">CRÈME DESSERT</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Chocolat noisette</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
@@ -149,8 +173,8 @@
 							</a>
 						</div>
 					</div>
+					<!--item-->
 				</div>
-
 				<!-- </div> -->
 				<div class="col col-md-4 mb-5" -->
 					<!--item-->
@@ -164,7 +188,7 @@
 								<img src="assets/images/content/img-gout-pistache.png" class="gout-image" alt="Gout"
 									loading="lazy" />
 								<!-- <span class="tag-reputation badgep-5"></span> -->
-								<span class="tag py-2 px-2 d-block">CRÈME DESSERT</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Pistache</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
@@ -188,6 +212,28 @@
 								<!-- <span class="tag-reputation badgep-5"></span> -->
 								<span class="tag tag2 py-2 px-2 d-block">Flan</span>
 								<span class="gout d-block">Flan caramel</span>
+								<span class="cta-detail d-block b-hover">
+									<i class="chevron-right"></i>
+								</span>
+							</a>
+						</div>
+					</div>
+					<!--item-->
+				</div>
+				<div class="col col-md-4 mb-5">
+					<!--item-->
+					<div id="caramel" class="col my-3">
+						<div class="product-choco position-relative px-3">
+							<a href="danette-flan-caramel-maxi" class="stretched-link d-flex flex-column">
+								<span class="bg-pot-image-choco"></span>
+								<div class="box-bg-product-choco"></div>
+								<img src="assets/images/content/pot-flan-caramel-maxi.png"
+									class="pot-image w-75 mx-auto d-block mx-lg-auto img-fluid m-l-5" alt="Danette"
+									loading="lazy" />
+								<img src="assets/images/content/img-gout-caramel.png" class="gout-image" alt="Gout" />
+								<!-- <span class="tag-reputation badgep-5"></span> -->
+								<span class="tag tag2 py-2 px-2 d-block">Flan</span>
+								<span class="gout d-block">Flan caramel Maxi</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
 								</span>

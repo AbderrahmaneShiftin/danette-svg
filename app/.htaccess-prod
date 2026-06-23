@@ -9,6 +9,7 @@ RewriteRule ^produits/?$ produits.php
 RewriteRule ^danette-chocolat/?$ danette-chocolat.php 
 RewriteRule ^danette-chocolat-maxi/?$ danette-chocolat-maxi.php 
 RewriteRule ^danette-caramel/?$ danette-caramel.php
+RewriteRule ^danette-caramel-maxi/?$ danette-caramel-maxi.php
 RewriteRule ^danette-vanille/?$ danette-vanille.php  
 RewriteRule ^danette-noisette/?$ danette-noisette.php 
 RewriteRule ^danette-chocolat-noir/?$ danette-chocolat-noir.php 
@@ -16,7 +17,8 @@ RewriteRule ^danette-chocolat-blanc/?$ danette-chocolat-blanc.php
 RewriteRule ^danette-caramel-sale/?$ danette-caramel-sale.php 
 RewriteRule ^danette-pistache/?$ danette-pistache.php 
 RewriteRule ^danette-banane/?$ danette-banane.php 
-RewriteRule ^danette-flan-caramel/?$ danette-flan-caramel.php 
+RewriteRule ^danette-flan-caramel/?$ danette-flan-caramel.php
+RewriteRule ^danette-flan-caramel-maxi/?$ danette-flan-caramel-maxi.php  
 
 RewriteRule ^danette-fraise/?$ danette-fraise.php 
 RewriteRule ^danette-fruits-rouges/?$ danette-fruits-rouges.php 

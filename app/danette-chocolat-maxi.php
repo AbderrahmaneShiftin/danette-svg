@@ -63,8 +63,8 @@
                 </div>
                 <div class="product-detail-right col-md-6 pt-10 pe-md-5">
                     <span class="small-title">Danette®</span>
-                    <h2>Crème dessert</h2>
-                    <span class="tag d-block">Chocolat Maxi</span>
+                    <!-- <h2>Crème dessert</h2> -->
+                    <h2><span class="tag d-block">Chocolat Maxi</span></h2>
                     <p>Nos crèmes desserts aux goûts chocolatés et à la texture onctueuse sont irrésistibles !<br>
                         Dites oui à l'appel du chocolat et laissez-vous porter jusqu'au sommet de la gourmandise.</p>
                     <!--div class="commander">
@@ -326,7 +326,7 @@
                                     <img src="assets/images/content/img-gout-pistache.png" class="gout-image"
                                         alt="Gout pistache" loading="lazy" />
                                     <!--span class="tag-reputation badgep-5"></span-->
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
+                                    <!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
                                     <span class="gout d-block">Pistache</span>
                                     <span class="cta-detail d-block b-hover">
                                         <i class="chevron-right"></i>
@@ -349,7 +349,7 @@
                                     <img src="assets/images/content/img-gout-vanille.png" class="gout-image"
                                         alt="Gout Vanille" />
                                     <!-- <span class="tag-reputation badgep-5"></span> -->
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
+                                    <!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
                                     <span class="gout d-block">Vanille</span>
                                     <span class="cta-detail d-block b-hover">
                                         <i class="chevron-right"></i>
@@ -371,7 +371,7 @@
                                     <img src="assets/images/content/img-gout-noisette.png" class="gout-image"
                                         alt="Gout noisette" loading="lazy" />
                                     <!-- <span class="tag-reputation badgep-5"></span> -->
-                                    <span class="tag py-2 px-2 d-block">CRÈME DESSERT</span>
+                                    <!-- <span class="tag py-2 px-2 d-block">CRÈME DESSERT</span> -->
                                     <span class="gout d-block">Chocolat noisette</span>
                                     <span class="cta-detail d-block b-hover">
                                         <i class="chevron-right"></i>

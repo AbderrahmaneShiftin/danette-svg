@@ -192,7 +192,7 @@
                                     <img src="assets/images/content/gout-choco.png" class="gout-image" alt="Gout"
                                        loading="lazy" />
                                     <!-- <span class="tag-reputation badgep-5"></span> -->
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
+                                    <!--  <span class="tag py-2 px-2 d-block">Crème dessert</span> --> 
                                     <span class="gout d-block">Chocolat</span>
                                     <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
                                  </a>
@@ -213,7 +213,7 @@
                                     <img src="assets/images/content/gout-choco.png" class="gout-image" alt="Gout"
                                        loading="lazy" />
                                     <!-- <span class="tag-reputation badgep-5"></span> -->
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
+                                     <!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
                                     <span class="gout d-block">Chocolat Maxi</span>
                                     <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
                                  </a>
@@ -235,8 +235,30 @@
                                     <img src="assets/images/content/gout-caramel.png" class="gout-image" alt="Gout"
                                        loading="lazy" />
                                     <!--span class="tag-reputation badgep-5"></span-->
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
+                                     <!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
                                     <span class="gout d-block">Caramel</span>
+                                    <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
+                                 </a>
+                              </div>
+                           </div>
+                           <!--item-->
+                        </li>
+                        <li class="glide__slide">
+                           <!--item-->
+                           <div id="caramel" class="col my-3">
+                              <div class="product-choco position-relative px-3">
+                                 <a href="danette-caramel-maxi" class="stretched-link d-flex flex-column">
+                                    <span class="bg-pot-image-choco"></span>
+                                    <div class="box-bg-product-choco"></div>
+                                    <!--img src="assets/images/content/pot-caramel.png" class="pot-image d-block mx-lg-auto img-fluid m-l-5" alt="Danette" loading="lazy" /-->
+                                    <img src="assets/images/content/pot-caramel-3d-maxi.png"
+                                       class="pot-image w-75 mx-auto d-block mx-lg-auto img-fluid m-l-5" alt="Danette"
+                                       loading="lazy" />
+                                    <img src="assets/images/content/gout-caramel.png" class="gout-image" alt="Gout"
+                                       loading="lazy" />
+                                    <!--span class="tag-reputation badgep-5"></span-->
+                                     <!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
+                                    <span class="gout d-block">Caramel Maxi</span>
                                     <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
                                  </a>
                               </div>
@@ -257,7 +279,7 @@
                                     <img src="assets/images/content/img-gout-vanille.png" class="gout-image" alt="Gout"
                                        loading="lazy" />
                                     <!-- <span class="tag-reputation badgep-5"></span> -->
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
+                                     <!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
                                     <span class="gout d-block">Vanille</span>
                                     <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
                                  </a>
@@ -279,7 +301,7 @@
                                     <img src="assets/images/content/img-gout-noisette.png" class="gout-image" alt="Gout"
                                        loading="lazy" />
                                     <!--span class="tag-reputation badgep-5"></span-->
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
+                                     <!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
                                     <span class="gout d-block">Chocolat noisette</span>
                                     <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
                                  </a>
@@ -301,7 +323,7 @@
                                     <img src="assets/images/content/img-gout-pistache.png" class="gout-image"
                                        alt="Gout" />
                                     <!-- <span class="tag-reputation badgep-5"></span> -->
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
+                                     <!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
                                     <span class="gout d-block">Pistache</span>
                                     <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
                                  </a>
@@ -321,8 +343,28 @@
                                        loading="lazy" />
                                     <img src="assets/images/content/gout-caramel.png" class="gout-image" alt="Gout" />
                                     <!-- <span class="tag-reputation badgep-5"></span> -->
-                                    <span class="tag tag2 py-2 px-2 d-block">Flan</span>
+                                    <!-- <span class="tag tag2 py-2 px-2 d-block">Flan</span> -->
                                     <span class="gout d-block">Flan caramel</span>
+                                    <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
+                                 </a>
+                              </div>
+                           </div>
+                           <!--item-->
+                        </li>
+                        <li class="glide__slide">
+                           <!--item-->
+                           <div id="caramel" class="col my-3">
+                              <div class="product-choco position-relative px-3">
+                                 <a href="danette-flan-caramel-maxi" class="stretched-link d-flex flex-column">
+                                    <span class="bg-pot-image-choco"></span>
+                                    <div class="box-bg-product-choco"></div>
+                                    <img src="assets/images/content/pot-flan-caramel-maxi.png"
+                                       class="pot-image w-75 mx-auto d-block mx-lg-auto img-fluid m-l-5" alt="Danette"
+                                       loading="lazy" />
+                                    <img src="assets/images/content/gout-caramel.png" class="gout-image" alt="Gout" />
+                                    <!-- <span class="tag-reputation badgep-5"></span> -->
+                                    <!-- <span class="tag tag2 py-2 px-2 d-block">Flan</span> -->
+                                    <span class="gout d-block">Flan caramel Maxi</span>
                                     <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
                                  </a>
                               </div>

@@ -380,7 +380,7 @@
 								<img src="assets/images/content/gout-caramel.png" class="gout-image" alt="Gout"
 									loading="lazy" />
 								<!--span class="tag-reputation badgep-5"></span-->
-								<span class="tag py-2 px-2 d-block">Crème dessert</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Caramel</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
@@ -403,7 +403,7 @@
 								<img src="assets/images/content/img-gout-vanille.png" class="gout-image"
 									alt="Gout Vanille" />
 								<span class="tag-reputation badgep-5"></span>
-								<span class="tag py-2 px-2 d-block">Crème dessert</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Vanille</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
@@ -425,7 +425,7 @@
 								<img src="assets/images/content/img-gout-noisette.png" class="gout-image" alt="Gout"
 									loading="lazy" />
 								<span class="tag-reputation badgep-5"></span>
-								<span class="tag d-block">CRÈME DESSERT</span>
+								<!-- <span class="tag d-block">CRÈME DESSERT</span> -->
 								<span class="gout d-block">Noisette</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>

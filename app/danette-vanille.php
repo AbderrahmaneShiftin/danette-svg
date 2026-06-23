@@ -62,8 +62,8 @@
 				</div>
 				<div class="product-detail-right col-md-6 pt-10 pe-md-5">
 					<span class="small-title">Danette®</span>
-					<h2>Crème dessert</h2>
-					<span class="tag d-block">Vanille</span>
+					<!-- <h2>Crème dessert</h2> -->
+					<h2><span class="tag d-block">Vanille</span></h2>
 					<p>Avis aux palais aiguisés, nos crèmes desserts vous feront vivre à chaque cuillère, un exquis jeu
 						de saveurs qui ravira vos délicates papilles.<br>
 						On ne vous en dit pas plus, à vous de savourez !</p>
@@ -380,7 +380,7 @@
 								<img src="assets/images/content/gout-caramel.png" class="gout-image" alt="Gout Caramel"
 									loading="lazy" />
 								<!--span class="tag-reputation badgep-5"></span-->
-								<span class="tag py-2 px-2 d-block">Crème dessert</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Caramel</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
@@ -402,7 +402,7 @@
 									alt="Danette chocolat noisette" loading="lazy" />
 								<img src="assets/images/content/img-gout-noisette.png" class="gout-image"
 									alt="Gout chocolat noisette" loading="lazy" />
-								<span class="tag py-2 px-2 d-block">Crème dessert</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Chocolat noisette</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>
@@ -422,7 +422,7 @@
 									loading="lazy" />
 								<img src="assets/images/content/img-gout-pistache.png" class="gout-image" alt="Gout" />
 								<!-- <span class="tag-reputation badgep-5"></span> -->
-								<span class="tag py-2 px-2 d-block">Crème dessert</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Pistache</span>
 								<span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
 							</a>

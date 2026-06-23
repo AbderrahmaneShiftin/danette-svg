@@ -405,7 +405,7 @@ class="page-rest-sections">
                                         loading="lazy"
                                     />
                                     <!--span class="tag-reputation badgep-5"></span-->
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
+                                    <!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
                                     <span class="gout d-block">Chocolat Maxi</span>
                                     <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
                                 </a>
@@ -424,7 +424,7 @@ class="page-rest-sections">
                                 <img src="assets/images/content/pot-noisette.png" class="pot-image w-75 mx-auto d-block mx-lg-auto img-fluid m-l-5" alt="Danette noisette"/>
                                 <img src="assets/images/content/img-gout-noisette.png" class="gout-image" alt="Gout noisette" loading="lazy"/>
                                 <!-- <span class="tag-reputation badgep-5"></span> -->
-                                <span class="tag py-2 px-2 d-block">CRÈME DESSERT</span>
+                                <!-- <span class="tag py-2 px-2 d-block">CRÈME DESSERT</span> -->
                                 <span class="gout d-block">Chocolat noisette</span>
                                 <span class="cta-detail d-block b-hover">
                                     <i class="chevron-right"></i>
@@ -445,7 +445,7 @@ class="page-rest-sections">
                                 <img src="assets/images/content/pot-chocolat-blanc-new.png" class="pot-image w-75 mx-auto d-block mx-lg-auto img-fluid m-l-5" alt="Danette Chocolat blanc"/>
                                 <img src="assets/images/content/img-gout-choco-blanc.png" class="gout-image" alt="Gout chocolat blanc" loading="lazy"/>
                                 <!-- <span class="tag-reputation badgep-5"></span> -->
-                                <span class="tag py-2 px-2 d-block">CRÈME DESSERT</span>
+                                <!-- <span class="tag py-2 px-2 d-block">CRÈME DESSERT</span> -->
                                 <span class="gout d-block">Chocolat blanc</span>
                                 <span class="cta-detail d-block b-hover">
                                     <i class="chevron-right"></i>

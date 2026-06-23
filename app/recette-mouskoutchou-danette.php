@@ -73,8 +73,8 @@
                      </div>
                      <div class="col">
                         <span><b>Produit Danette utilisé</b></span><br>
-                        <span class="used-product-title"><b>Danette®Crème dessert</b></span><br>
-                        <span><b>Chocolat</b></span><br>
+                        <span class="used-product-title"><b>Danette® Chocolat</b></span><br>
+                        <!-- <span><b>Chocolat</b></span><br> -->
                      </div>
                   </div>
                </div>

@@ -336,7 +336,7 @@
 								<img src="assets/images/content/img-gout-choco-noir.png" class="gout-image"
 									alt="Gout chocolat noir" loading="lazy" />
 								<!--span class="tag-reputation badgep-5"></span-->
-								<span class="tag py-2 px-2 d-block">Crème dessert</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Chocolat noir</span>
 								<span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
 							</a>
@@ -358,7 +358,7 @@
 								<img src="assets/images/content/gout-choco.png" class="gout-image"
 									alt="Gout chocolat maxi" loading="lazy" />
 								<!--span class="tag-reputation badgep-5"></span-->
-								<span class="tag py-2 px-2 d-block">Crème dessert</span>
+								<!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
 								<span class="gout d-block">Chocolat Maxi</span>
 								<span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
 							</a>
@@ -379,7 +379,7 @@
 								<img src="assets/images/content/img-gout-noisette.png" class="gout-image"
 									alt="Gout noisette" loading="lazy" />
 								<!-- <span class="tag-reputation badgep-5"></span> -->
-								<span class="tag py-2 px-2 d-block">CRÈME DESSERT</span>
+								<!-- <span class="tag py-2 px-2 d-block">CRÈME DESSERT</span> -->
 								<span class="gout d-block">Chocolat noisette</span>
 								<span class="cta-detail d-block b-hover">
 									<i class="chevron-right"></i>

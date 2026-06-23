@@ -24,14 +24,19 @@
       .box-bg-product-choco {
         overflow: hidden;
         position: absolute;
-        height: 65%;
+        // height: 65%;
+        height: 77%;
         width: 100%;
         background-image: url("../../assets/images/template/bg-product-fraise.png");
         background-position: center;
-        background-size: cover;
+        // background-size: cover;
+        background-size: contain;
+        background-repeat: no-repeat;
         margin: auto;
         z-index: -2;
-        border-radius: 40%/50%;
+        // border-radius: 40%/50%;
+        // border-radius: 30%/40%;
+        // border-radius: 22%/52%;
         bottom: 0;
         &::before {
           content: "";
@@ -45,11 +50,11 @@
           z-index: -1;
           //height: 0px;
           height: 100%;
-          width: 100%;
+          width: 85%;
         }
         &::after {
           content: "";
-          background-image: url("../../assets/images/template/effect-fraise-default.png");
+          // background-image: url("../../assets/images/template/effect-fraise-default.png");
           background-position: top;
           background-repeat: no-repeat;
           background-size: contain;

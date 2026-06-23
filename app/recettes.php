@@ -94,7 +94,7 @@
                         </div>
                         <div class="col-12 text-center w-100">
                             <div class="row gallery ">
-                                <div class="col-sm-6 col-lg-4 mb-5 dessert">
+                                <!-- <div class="col-sm-6 col-lg-4 mb-5 dessert">
                                     <div class="portfolio-wrapper section-image position-relative">
                                         <a
                                             href="recette-charlotte-danette-chocolat-blanc"
@@ -117,7 +117,7 @@
                                                     class="chevron-right "></i></span>
                                         </a>
                                     </div>
-                                </div>
+                                </div> -->
                                 <div class="col-sm-6 col-lg-4 mb-5 gateau">
                                     <div class="portfolio-wrapper section-image position-relative">
                                         <a
@@ -349,7 +349,7 @@
                                         loading="lazy"
                                     />
                                     <!--span class="tag-reputation badgep-5"></span-->
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
+                                    <!-- <span class="tag py-2 px-2 d-block">Crème dessert</span> -->
                                     <span class="gout d-block">Caramel</span>
                                     <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
                                 </a>
@@ -359,36 +359,23 @@
                     </div>
                     <div class="col-12 col-md-4 mb-5">
                         <!--item-->
-                        <div
-                            id="banane"
-                            class="col my-3"
-                        >
-                            <div class="product-choco position-relative px-3">
-                                <a
-                                    href="danette-banane"
-                                    class="stretched-link d-flex flex-column"
-                                >
+                        <div id="caramel" class="col my-3">
+                              <div class="product-choco position-relative px-3">
+                                 <a href="danette-flan-caramel" class="stretched-link d-flex flex-column">
                                     <span class="bg-pot-image-choco"></span>
                                     <div class="box-bg-product-choco"></div>
-                                    <img
-                                        src="assets/images/content/pot-banane-3d.png"
-                                        class="pot-image w-75 mx-auto d-block mx-lg-auto img-fluid m-l-5"
-                                        alt="Danette"
-                                        loading="lazy"
-                                    />
-                                    <img
-                                        src="assets/images/content/img-gout-banane-new.png"
-                                        class="gout-image"
-                                        alt="Gout"
-                                    />
-                                    <span class="tag-reputation badgep-5"></span>
-                                    <span class="tag py-2 px-2 d-block">Crème dessert</span>
-                                    <span class="gout d-block">Banane</span>
+                                    <img src="assets/images/content/pot-flan-caramel.png"
+                                       class="pot-image w-75 mx-auto d-block mx-lg-auto img-fluid m-l-5" alt="Danette"
+                                       loading="lazy" />
+                                    <img src="assets/images/content/gout-caramel.png" class="gout-image" alt="Gout" />
+                                    <!-- <span class="tag-reputation badgep-5"></span> -->
+                                    <!-- <span class="tag tag2 py-2 px-2 d-block">Flan</span> -->
+                                    <span class="gout d-block">Flan caramel</span>
                                     <span class="cta-detail d-block b-hover"><i class="chevron-right"></i></span>
-                                </a>
-                            </div>
-                        </div>
-                        <!--item-->
+                                 </a>
+                              </div>
+                           </div>
+                           <!--item-->
                     </div>
                     <div class="col-12 col-md-4 mb-5">
                         <!--item-->
@@ -400,7 +387,7 @@
 									<img src="assets/images/content/pot-noisette.png" class="pot-image w-75 mx-auto d-block mx-lg-auto img-fluid m-l-5" alt="Danette"/>
 									<img src="assets/images/content/img-gout-noisette.png" class="gout-image" alt="Gout" loading="lazy"/>
 									<span class="tag-reputation badgep-5"></span>
-									<span class="tag d-block">CRÈME DESSERT</span>
+									<!-- <span class="tag d-block">CRÈME DESSERT</span> -->
 									<span class="gout d-block">Noisette</span>
 									<span class="cta-detail d-block b-hover">
 										<i class="chevron-right"></i>

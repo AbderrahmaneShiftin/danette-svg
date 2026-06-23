@@ -67,7 +67,7 @@
                   </ul>
                   <div class="row d-flex align-items-center used-product">
                      <div class="col">
-                        <a href="danette-chocolat"><img
+                        <a href="danette-caramel"><img
                            src="assets/images/content/used-product-danette-caramel.png"
                            alt="chocolat-blanc"
                            class="used-product-image"
@@ -75,8 +75,8 @@
                      </div>
                      <div class="col">
                         <span><b>Produit Danette utilisé</b></span><br>
-                        <span class="used-product-title"><b>Danette®Crème dessert</b></span><br>
-                        <span><b>Caramel</b></span><br>
+                        <span class="used-product-title"><b>Danette® Caramel</b></span><br>
+                        <!-- <span><b>Caramel</b></span><br> -->
                      </div>
                   </div>
                </div>

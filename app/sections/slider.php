@@ -25,7 +25,7 @@
                      <p class="lead hero-cta-title">Danette Chocolat</p>
                      <h1 class="display-5 lh-2 my-4 hero-cta-texte">La gourmandise en un pot </h1>
                      <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-                        <a href="produits" style="color: #fff !important;"
+                        <a href="danette-chocolat" style="color: #fff !important;"
                            class="white btn btn-danette-red rounded-pill btn-lg px-5 py-3 me-md-2 hero-cta-button">
                            Découvrez
                            el
@@ -44,9 +44,9 @@
                   </div>
                   <div class="col-lg-5 mt--3 mr--3 px-5 hero-block-left animate__animated">
                      <p class="lead hero-cta-title">Danette Caramel</p>
-                     <h1 class="display-5 lh-2 my-4 hero-cta-texte">La crème dessert au bon goût du caramel. </h1>
+                     <h1 class="display-5 lh-2 my-4 hero-cta-texte">Danette au bon goût du caramel. </h1>
                      <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-                        <a href="produits" style="color: #fff !important;"
+                        <a href="danette-caramel" style="color: #fff !important;"
                            class="white btn btn-danette-red rounded-pill btn-lg px-5 py-3 me-md-2 hero-cta-button">
                            Découvrez
                            el
@@ -67,7 +67,7 @@
                      <p class="lead hero-cta-title">Danette Vanille</p>
                      <h1 class="display-5 lh-2 my-4 hero-cta-texte">La douceur de la vanille sublimée. </h1>
                      <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-                        <a href="produits" style="color: #fff !important;"
+                        <a href="danette-vanille" style="color: #fff !important;"
                            class="white btn btn-danette-red rounded-pill btn-lg px-5 py-3 me-md-2 hero-cta-button">
                            Découvrez
                            el

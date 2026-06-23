@@ -7,7 +7,7 @@
 }
 
 #home-products {
-  background-image: url("../../assets/images/template/bg-home-products-section.png");
+  // background-image: url("../../assets/images/template/bg-home-products-section.png");
   background-position: bottom;
   background-repeat: no-repeat;
   background-size: contain;
@@ -48,23 +48,51 @@
       .box-bg-product-choco {
         overflow: hidden;
         position: absolute;
-        height: 65%;
+        // height: 65%;
+        height: 77%;
         width: 100%;
         background-image: url("../../assets/images/template/bg-product-choco.png");
         background-position: center;
-        background-size: cover;
+        // background-size: cover;
+        background-size: contain;
+        background-repeat: no-repeat;
         margin: auto;
         z-index: -2;
-        border-radius: 40%/50%;
+        // border-radius: 40%/50%;
+        // border-radius: 30%/40%;
+        // border-radius: 24%/50%;
         bottom: 0;
-
         &::before {
-          content: url("../../assets/images/template/effect-choco-hover.svg");
+          content: "";
+          background-image: url("../../assets/images/template/effect-choco-hover.svg");
+          background-position: top;
+          background-repeat: no-repeat;
+          background-size: contain;
           position: absolute;
           top: -100%;
-          left: 5%;
+          left: 9%;
           z-index: -1;
-          height: 0px;
+          //height: 0px;
+          height: 100%;
+          width: 82%;
+
+          -webkit-mask-image: radial-gradient(
+            circle,
+            rgba(0, 0, 0, 1) 50%,
+            rgba(0, 0, 0, 0) 70%
+          );
+          mask-image: radial-gradient(
+            circle,
+            rgba(0, 0, 0, 1) 50%,
+            rgba(0, 0, 0, 0) 70%
+          );
+
+          // content: url("../../assets/images/template/effect-choco-hover.svg");
+          // position: absolute;
+          // top: -100%;
+          // left: 5%;
+          // z-index: -1;
+          // height: 0px;
         }
 
         /* &::after {
@@ -83,7 +111,7 @@
           // z-index: -1;
           // height: 0px;
           content: "";
-          background-image: url("../../assets/images/template/effect-choco-default.png");
+          // background-image: url("../../assets/images/template/effect-choco-default.png");
           background-position: top;
           background-repeat: no-repeat;
           background-size: contain;
@@ -256,7 +284,6 @@
   /**********/
 }
 
-
 // BREAKPOINT TABLETTE
 @include media-breakpoint-down(lg) {
   #home-products {
@@ -285,9 +312,7 @@
       right: 0;
     }
   }
-
 }
-
 
 // BREAKPOINT MOBILE
 
@@ -317,7 +342,7 @@
             z-index: -1;
             height: 100%;
             width: 100%;
-            background-image: url("../../assets/images/template/effect-choco-default.svg");
+            // background-image: url("../../assets/images/template/effect-choco-default.svg");
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -348,8 +373,6 @@
       }
     }
   }
-
-
 }
 
 @include media-breakpoint-down(sm) {
@@ -378,7 +401,7 @@
             z-index: -1;
             height: 100%;
             width: 100%;
-            background-image: url("../../assets/images/template/effect-choco-default.svg");
+            // background-image: url("../../assets/images/template/effect-choco-default.svg");
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;

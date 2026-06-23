@@ -1,0 +1,67 @@
+@use '../custom' as *;
+.products-list-page,
+.product-detail-page {
+    #home-social {
+        margin-top: 0;
+        background-color: #fff;
+    }
+}
+
+#home-social {
+    margin-top: -25rem;
+    .sub-title {
+        font-size: 4em;
+    }
+    .section-desc {
+        font-size: 1.5em;
+    }
+    .second-row {
+        background-image: url('../../assets/images/template/bg-social.png');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding: 17rem 0;
+        .right {
+            position: relative;
+            text-align: center;
+            background-image: url('../../assets/images/template/insta-section.svg');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: contain;
+            height: 350px;
+            display: flex;
+            justify-content: center;
+            .insta-section {
+                position: absolute;
+                top: -20%;
+                .insta-big-icon {
+                    display: block;
+                    width: 180px;
+                    height: auto;
+                    margin: 0 auto 2rem;
+                }
+                .title {
+                    font-size: 2rem;
+                    font-family: BlogScriptW00;
+                    color: $secondary;
+                }
+            }
+        }
+    }
+}
+
+@include media-breakpoint-down(lg) {
+    #home-social {
+        .sub-title {
+            font-size: 3em;
+        }
+    }
+}
+
+@include media-breakpoint-down(md) {
+    #home-social {
+        .sub-title {
+            font-size: 2em;
+        }
+    }
+}

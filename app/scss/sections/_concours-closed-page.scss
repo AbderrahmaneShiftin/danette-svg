@@ -1,0 +1,623 @@
+@use "../custom" as *;
+.concours-closed-page {
+  background-image: url("../../assets/images/template/bg-concours-top-left.svg"),
+    url("../../assets/images/template/bg-concours-top-right.svg");
+  background-position: top left, top right;
+  background-repeat: no-repeat, no-repeat;
+  background-size: auto, auto;
+
+  .concour-infos {
+    .voir-gagnants-link {
+      font-weight: bold;
+      font-size: 1.3em;
+      &::after {
+        content: "";
+        display: block;
+        text-align: left;
+        height: 1rem;
+        background-image: url("../../assets/images/template/sub-title.svg");
+        background-position: left;
+        background-repeat: no-repeat;
+        background-size: auto;
+      }
+    }
+    
+    .left {
+      background-color: transparent;
+
+      width: 90%;
+      height: 380px;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      justify-content: center;
+      padding-left: 50px;
+      z-index: 2;
+      position: relative;
+      .tag-challenge {
+        display: block;
+        background-image: url("../../assets/images/template/bg-tag-challenge.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        color: #fff;
+        padding: 1rem;
+      }
+      h2 {
+        font-size: 2.5em;
+        font-weight: 600;
+      }
+      p.description {
+        font-size: 1.2em;
+      }
+      .date-timer {
+        display: flex;
+        align-items: center;
+        .concour-dates {
+          background-image: url("../../assets/images/template/bg-concour-date-closed.svg");
+          background-position: center;
+          background-repeat: no-repeat;
+          background-size: contain;
+          color: #fff;
+          font-weight: 600;
+          padding: 1rem;
+        }
+        .concour-timer {
+          display: inline-flex;
+          align-items: center;
+          .timer-box {
+            background-image: url("../../assets/images/template/concour-timer-box-bg.svg");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: contain;
+            padding: 10px;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 70px;
+            height: 80px;
+            .number {
+              display: flex;
+              font-size: 2em;
+              font-weight: 600;
+              line-height: 1em;
+            }
+            .text {
+              display: flex;
+              font-size: 1em;
+              font-weight: 600;
+              line-height: 1em;
+            }
+          }
+          .separation {
+            font-size: 2em;
+            font-weight: 600;
+            color: $primary;
+          }
+        }
+      }
+    }
+    .right {
+      .hero-receipt-video {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* background-image: url('../../assets/images/template/bg-hero-receipt-video.png');
+        background-position-x: 65%;
+        background-repeat: no-repeat;
+        background-size: contain;
+        */
+        padding-top: 20px;
+        .bg-hero-receipt-video {
+          position: absolute;
+          z-index: 0;
+          mix-blend-mode: multiply;
+          height: 55%;
+          right: 7%;
+          transition: all 1s ease;
+        }
+        .video-thumbnail {
+          z-index: 1;
+          filter: grayscale(100%);
+        }
+        a {
+          display: block;
+          position: absolute;
+          height: 100%;
+          width: 100%;
+          top: 0;
+          z-index: 5;
+        }
+        .video-play {
+          position: absolute;
+          width: 80px;
+          height: 80px;
+          z-index: 1;
+        }
+        .modal-content {
+          align-items: center;
+          .btn-close-modal {
+            position: absolute;
+            top: -20px;
+          }
+        }
+        &:hover {
+          .video-play {
+            width: 85px;
+            height: 85px;
+            transform: scale(1.2), translate(-50%, -50%);
+            transition: all 1s ease;
+            animation: fadein 2s;
+          }
+          &::before {
+            opacity: 1;
+            transform: scale(1.2);
+            animation: ease 2s;
+          }
+          .bg-hero-receipt-video {
+            transform: scale(1.1);
+            animation: ease 2s;
+          }
+        }
+        &::before {
+          content: "";
+          position: absolute;
+          height: 90%;
+          width: 90%;
+          display: block;
+          margin-left: -1rem;
+          margin-top: 3rem;
+          padding: 10%;
+          background-image: url("../../assets/images/template/bg-image-receipt.svg");
+          background-size: contain;
+          background-repeat: no-repeat;
+          opacity: 0;
+          transition: all 1s ease;
+          z-index: 2;
+        }
+        .video-btn {
+          display: block;
+          position: absolute;
+          height: 80%;
+          width: 50%;
+          top: 0;
+          z-index: 5;
+        }
+      }
+    }
+  }
+  .consours-rest {
+    background-color: #f5f3f0;
+    position: relative;
+    padding: 1rem 0;
+    &::before {
+      content: "";
+      background-image: url("../../assets/images/template/bg-contact-form-top.svg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      display: block;
+      min-height: 130px;
+      width: 100%;
+      position: absolute;
+      top: -130px;
+      z-index: -1;
+    }
+    &::after {
+      content: "";
+      background-image: url("../../assets/images/template/bg-contact-form-bottom.svg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      display: block;
+      min-height: 130px;
+      width: 100%;
+      position: absolute;
+      bottom: -130px;
+      z-index: -1;
+    }
+  }
+  .gagnants {
+    background-image: url("../../assets/images/template/bg-form.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    h3 {
+      font-family: "BlogScriptW00-Regular", sans-serif;
+      font-size: 2em;
+      font-weight: bold;
+      background-image: url("../../assets/images/template/gagnants-h3-bg.svg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: contain;
+      padding: 4rem;
+    }
+    .download-link {
+        color: #fff !important;
+        background-color: #194a88;
+        padding: 1rem 2rem;
+        border-radius: 30px;
+        font-weight: bold;
+      }
+
+      .slick-prev::before {
+        content: url("../../assets/images/template/slick-prev-before.svg") !important;
+      }
+      .slick-next::before {
+        content: url("../../assets/images/template/slick-prev-after.svg") !important;
+      }
+  }
+
+  #home-social {
+    margin-top: 0;
+  }
+  .contact-form {
+    background-color: #f5f3f0;
+
+    position: relative;
+    padding: 1rem 0;
+
+    .form-bg {
+      background-image: url("../../assets/images/template/bg-form.svg");
+      background-position: top;
+      background-repeat: no-repeat;
+      background-size: auto;
+      padding: 3rem 0 8rem;
+      margin-top: 5rem;
+      form {
+        width: max-content;
+        h2 {
+          font-weight: 600;
+        }
+        label:not(.btn) {
+          position: absolute;
+          background-color: #fff;
+          margin-left: 20px;
+          margin-top: -10px;
+          padding: 0 10px;
+          font-weight: 600;
+        }
+        label#accept-check {
+          position: relative;
+          background-color: #fff;
+          margin: 0;
+          padding: 0;
+          font-weight: 600;
+          margin-bottom: 10px;
+        }
+        label[for="message"] {
+          margin-top: 0;
+        }
+        .radio-select-label {
+          font-weight: 600;
+          font-size: 1.2em;
+        }
+        .btn-radio-form {
+          border: 3px dashed #d3d3d3;
+          border-radius: 15px;
+          color: #194a88;
+          padding: 0.5rem 1rem;
+          font-weight: 600;
+          margin-right: 15px;
+        }
+        .radio-active {
+          border: 3px solid #26d886;
+          box-shadow: 0 0 0 0.25rem #26d88645;
+        }
+        input.form-control {
+          border: none;
+          //background-image: url("../../assets/images/template/form-input-bg.svg");
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: cover;
+          height: 60px;
+          width: 500px;
+          font-weight: 600;
+          color: $danette-blue;
+          border: 3px dashed #d3d3d3;
+          border-radius: 15px;
+          &:focus {
+            box-shadow: none;
+          }
+        }
+        textarea.form-control {
+          border: none;
+          background-image: url("../../assets/images/template/form-textarea-bg.svg");
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: contain;
+          height: 280px;
+          width: 500px;
+          padding-top: 25px;
+          padding-bottom: 20px;
+          font-weight: 600;
+          color: $danette-blue;
+          &:focus {
+            box-shadow: none;
+          }
+        }
+        .error {
+          color: #ff3333;
+          display: block;
+        }
+      }
+    }
+    .form-call {
+      position: relative;
+      background-image: url("../../assets/images/template/form-call-bg.svg");
+      background-position: top;
+      background-repeat: no-repeat;
+      background-size: contain;
+      margin-top: 2rem;
+      height: 300px;
+      width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      .text-1 {
+        color: $primary;
+        font-weight: 600;
+        display: block;
+      }
+      .text-2 {
+        color: $danette-blue;
+        font-size: 2em;
+        font-weight: 600;
+        display: block;
+      }
+      .form-call-btn {
+        display: flex;
+        align-items: center;
+        background-color: #26d886;
+        color: #fff !important;
+        border-radius: 50px;
+        padding: 1rem 2rem;
+        width: max-content;
+        position: absolute;
+        bottom: 0;
+        left: 3rem;
+        font-weight: 600;
+      }
+    }
+    &::before {
+      content: "";
+      background-image: url("../../assets/images/template/bg-contact-form-top.svg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      display: block;
+      min-height: 130px;
+      width: 100%;
+      position: absolute;
+      top: -130px;
+      z-index: -1;
+    }
+    &::after {
+      content: "";
+      background-image: url("../../assets/images/template/bg-contact-form-bottom.svg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      display: block;
+      min-height: 130px;
+      width: 100%;
+      position: absolute;
+      bottom: -130px;
+      z-index: -1;
+    }
+  }
+}
+/**********************/
+.file-upload {
+  background-color: #ffffff;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.file-upload-btn {
+  width: 200px;
+  margin: 0;
+  color: #fff;
+  background: $danette-blue;
+  border: none;
+  padding: 10px;
+  border-radius: 25px;
+  transition: all 0.2s ease;
+  outline: none;
+  font-weight: 700;
+}
+
+.file-upload-btn:hover {
+  background: #1aa059;
+  color: #ffffff;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.file-upload-btn:active {
+  border: 0;
+  transition: all 0.2s ease;
+}
+
+.file-upload-content {
+  display: none;
+  text-align: center;
+}
+
+.file-upload-input {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.image-upload-wrap {
+  margin-top: 20px;
+  border: 3px dashed #d3d3d3;
+  position: relative;
+  padding: 2rem;
+  border-radius: 15px;
+}
+
+.image-dropping,
+.image-upload-wrap:hover {
+  background-color: #d9ecf8;
+  border: 3px dashed #ffffff;
+}
+
+.image-title-wrap {
+  padding: 0 15px 15px 15px;
+  color: #222;
+}
+
+.drag-text {
+  text-align: center;
+}
+
+.drag-text h3 {
+  font-weight: 600;
+  color: $danette-blue;
+  padding: 0;
+  &::before {
+    content: url("../../assets/images/template/icon-drag.svg");
+    display: flex;
+    height: 60px;
+    width: 60px;
+    margin: auto;
+    margin-bottom: 20px;
+  }
+}
+
+.file-upload-image {
+  max-height: 200px;
+  max-width: 200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.remove-image {
+  width: 200px;
+  margin: 0;
+  color: #fff;
+  background: $primary;
+  border: none;
+  padding: 10px;
+  border-radius: 25px;
+
+  transition: all 0.2s ease;
+  outline: none;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.remove-image:hover {
+  background: #c13b2a;
+  color: #ffffff;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.remove-image:active {
+  border: 0;
+  transition: all 0.2s ease;
+}
+/***********************/
+@include media-breakpoint-down(lg) {
+  .concours-closed-page {
+    background-image: url("../../assets/images/template/bg-concours-top-left.svg"),
+      none;
+    .concour-infos {
+      .left {
+        width: 100%;
+        height: 100%;
+        .date-timer {
+          // flex-direction: column;
+        }
+      }
+    }
+  }
+
+  .concours-closed-page {
+    .contact-form {
+      .form-bg {
+        background-size: cover;
+        padding: 3rem 0 4rem;
+      }
+    }
+  }
+
+  .concours-closed-page {
+    .contact-form {
+      .form-bg {
+        form {
+          .btn-radio-form {
+            border: 2px dashed #d3d3d3;
+            padding: 0.5rem 7px;
+            margin-right: 5px;
+          }
+        }
+      }
+    }
+  }
+}
+@include media-breakpoint-down(md) {
+  .concours-closed-page {
+    .gagnants {
+      background-size: auto;
+    }
+    .concour-infos {
+      .left {
+        width: 100%;
+        height: 100%;
+        .date-timer {
+          flex-direction: column;
+        }
+      }
+      .right {
+        .hero-receipt-video {
+          &::before {
+            opacity: 1;
+            width: 100%;
+            height: 100%;
+          }
+        }
+      }
+    }
+    .contact-form {
+      .form-bg {
+        form {
+          input.form-control {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}
+@include media-breakpoint-up(md) {
+  .contact-page {
+    .contact-infos {
+      .left {
+        margin-right: -3rem;
+      }
+      .right {
+        margin-left: -3rem;
+        .map {
+          .place-card {
+            display: none !important;
+          }
+        }
+      }
+    }
+    .contact-form {
+      form {
+        width: max-content;
+      }
+    }
+  }
+}

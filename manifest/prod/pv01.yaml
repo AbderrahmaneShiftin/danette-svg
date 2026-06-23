@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: danette-algerie-efs-uploads-pv
+spec:
+  capacity:
+    storage: 5Gi
+  volumeMode: Filesystem
+  accessModes:
+    - ReadWriteMany
+  persistentVolumeReclaimPolicy: Retain
+  storageClassName: danette-algerie-efs-sc01
+  csi:
+    driver: efs.csi.aws.com
+    volumeHandle: fs-0ccbc0841fc59be8c:/eks-prod-danette-algerie/

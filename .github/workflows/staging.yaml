@@ -1,0 +1,86 @@
+name: danette-algerie Staging ## $Project Name / $Branch
+
+on:
+  push:
+    branches:
+      - staging ## CHANGE Branch Name HERE !!!
+
+permissions:
+  id-token: write  ## NEEDED!!!
+
+jobs:
+  credentials_build_deploy:
+    name: Building and Pushing the Image
+    runs-on: [self-hosted, staging] ## private runner
+
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v3
+      with:
+        token:  ${{ secrets.COMMERCIAL_IT_HIVE_V3 }}   ## Permission: repo, workflow, write:packages
+
+    - name: Configure AWS credentials
+      uses: aws-actions/configure-aws-credentials@v1
+      with:
+        role-to-assume: arn:aws:iam::529418882016:role/GitHubActionsRole  # change AWS account HERE
+        aws-region: eu-west-1
+
+    - name: Retrieve Secrets DB cred
+      uses: aws-actions/aws-secretsmanager-get-secrets@v1
+      with:
+        secret-ids: |
+          danette-algerie
+        parse-json-secrets: true
+    
+    - name: Login to Amazon ECR
+      id: login-ecr
+      uses: aws-actions/amazon-ecr-login@v1      
+
+    - name: Build, tag, and push image to Amazon ECR
+      env:
+        ECR_REGISTRY:  ${{ steps.login-ecr.outputs.registry }}         
+        ECR_REPOSITORY: danette-algerie-staging  ## CHANGE ECR Name HERE!!!
+      run: |
+        IMAGE_TAG=$(git rev-parse --short "$GITHUB_SHA")
+        ENV=staging                                    ## CHANGE Env Name HERE!!!
+        BRANCH=${GITHUB_REF##*/}
+        
+        #------------- Docker-compose build mode -------------------
+        #- docker-compose -f docker-compose-staging.yml build
+        #- docker-compose -f docker-compose-staging.yml push
+        #----------- Dockerfile build mode -------------------
+        
+        docker build -f Dockerfile-$ENV --build-arg ARG_ENV=${ENV} -t $ECR_REGISTRY/$ECR_REPOSITORY:$BRANCH-$IMAGE_TAG .
+        docker push $ECR_REGISTRY/$ECR_REPOSITORY:$BRANCH-$IMAGE_TAG
+        echo $IMAGE_TAG
+        sed -i "s|CHANGE-DBHOST-VALUE|$DANETTE_ALGERIE_DB_HOST|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-DBNAME-VALUE|$DANETTE_ALGERIE_DB_NAME|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-DBPASSWD-VALUE|$DANETTE_ALGERIE_DB_PASSWD|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-DBUSER-VALUE|$DANETTE_ALGERIE_DB_USER|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-BASE64|$DANETTE_ALGERIE_BASE_64_AUTH|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-AWS_SES_HOST-VALUE|$(grep ^AWS_SES_HOST= app/.env-staging | cut -d= -f2)|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-AWS_SES_PORT-VALUE|$(grep ^AWS_SES_PORT= app/.env-staging | cut -d= -f2)|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-AWS_SES_SMTP_AUTH-VALUE|$(grep ^AWS_SES_SMTP_AUTH= app/.env-staging | cut -d= -f2)|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-AWS_SES_USER-VALUE|$(grep ^AWS_SES_USER= app/.env-staging | cut -d= -f2)|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-CONTACT_SEND_MAIL_FROM-VALUE|$(grep ^CONTACT_SEND_MAIL_FROM= app/.env-staging | cut -d= -f2)|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-AWS_SES_KEY-VALUE|$(grep ^AWS_SES_KEY= app/.env-staging | cut -d= -f2)|g" manifest/staging/deployment.yaml
+        sed -i "s|CHANGE-CONTACT_ADD_ADDRESS-VALUE|$(grep ^CONTACT_ADD_ADDRESS= app/.env-staging | cut -d= -f2)|g" manifest/staging/deployment.yaml
+
+        cd manifest/staging                                                             ## CHANGE DIR Name HERE!!!
+        sed -i "s|CHANGE-IMAGE-NAME|$ECR_REGISTRY/$ECR_REPOSITORY:$BRANCH-$IMAGE_TAG|g" deployment.yaml
+    - name: Deploy to EKS with Kustomization
+      run: |
+        kubectl config use-context arn:aws:eks:eu-west-1:529418882016:cluster/hive-v3-staging-eks
+        kubectl apply -f manifest/staging/a_namespace.yaml
+        kubectl apply -f manifest/staging/efs_folder_creation_staging.yaml
+        kubectl apply -f manifest/staging/deployment.yaml
+        kubectl apply -f manifest/staging/ingress.yaml
+        kubectl apply -f manifest/staging/service.yaml
+        kubectl apply -f manifest/staging/sc01.yaml
+        kubectl apply -f manifest/staging/pv01.yaml
+        kubectl apply -f manifest/staging/pvc01.yaml
+        kubectl apply -f manifest/staging/roles.yaml
+        kubectl apply -f manifest/staging/hpa.yaml
+        kubectl delete -f manifest/staging/efs_folder_creation_staging.yaml
+
+        kubectl get svc -n danette-algerie-staging

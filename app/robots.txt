@@ -1,0 +1,20 @@
+User-Agent: *
+Disallow: /assets
+Disallow: /cgi-bin
+Disallow: /participation
+Disallow: /scss
+Disallow: /soon
+Disallow: /uploads
+Disallow: /vendor
+Disallow: /.htpassword
+Disallow: /config.php
+Disallow: /default.html
+Disallow: /error.php
+Disallow: /error
+Disallow: /send.php
+Disallow: /succes.php
+Disallow: /404.php
+Disallow: /404
+
+
+Sitemap: sitemap.xml

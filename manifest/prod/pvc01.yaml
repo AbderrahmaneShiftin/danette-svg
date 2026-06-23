@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: danette-algerie-efs-uploads-claim-01
+  namespace: danette-algerie-prod
+spec:
+  accessModes:
+    - ReadWriteMany
+  storageClassName: danette-algerie-efs-sc01
+  resources:
+    requests:
+      storage: 5Gi

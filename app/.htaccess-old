@@ -1,0 +1,81 @@
+RewriteEngine On
+
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+RewriteRule ^/?$ index.php 
+
+RewriteRule ^produits/?$ produits.php 
+RewriteRule ^danette-chocolat/?$ danette-chocolat.php 
+RewriteRule ^danette-chocolat-maxi/?$ danette-chocolat-maxi.php 
+RewriteRule ^danette-caramel/?$ danette-caramel.php
+RewriteRule ^danette-vanille/?$ danette-vanille.php  
+RewriteRule ^danette-noisette/?$ danette-noisette.php 
+# RewriteRule ^danette-chocolat-noir/?$ danette-chocolat-noir.php 
+# RewriteRule ^danette-chocolat-blanc/?$ danette-chocolat-blanc.php 
+# RewriteRule ^danette-caramel-sale/?$ danette-caramel-sale.php 
+RewriteRule ^danette-pistache/?$ danette-pistache.php 
+RewriteRule ^danette-banane/?$ danette-banane.php 
+RewriteRule ^danette-flan-caramel/?$ danette-flan-caramel.php 
+#RewriteRule ^danette-amande/?$ danette-amande.php 
+
+RewriteRule ^danette-fraise/?$ danette-fraise.php 
+RewriteRule ^danette-fruits-rouges/?$ danette-fruits-rouges.php 
+RewriteRule ^danette-fleur-oranger-pistache/?$ danette-fleur-oranger-pistache.php 
+
+RewriteRule ^danette-amande/?$ danette-noisette.php
+RewriteRule ^danette-chocolat-noir/?$ danette-chocolat.php 
+RewriteRule ^danette-chocolat-blanc/?$ danette-chocolat-maxi.php 
+RewriteRule ^danette-caramel-sale/?$ danette-caramel.php 
+RewriteRule ^danette-fraise/?$ danette-banane.php 
+RewriteRule ^danette-fruits-rouges/?$ danette-banane.php 
+RewriteRule ^danette-fleur-oranger-pistache/?$ danette-pistache.php 
+
+RewriteRule ^recettes/?$ recettes.php 
+RewriteRule ^recette-charlotte-danette-chocolat-blanc/?$ recette-charlotte-danette-chocolat-blanc.php 
+RewriteRule ^recette-cupcakes-danette-caramel/?$ recette-cupcakes-danette-caramel.php 
+RewriteRule ^recette-dome-danette-chocolat/?$ recette-dome-danette-chocolat.php 
+RewriteRule ^recette-layer-cake-danette-chocolat/?$ recette-layer-cake-danette-chocolat.php 
+RewriteRule ^recette-milkshake-danette/?$ recette-milkshake-danette.php 
+RewriteRule ^recette-mousse-au-chocolat-danette-chocolat/?$ recette-mousse-au-chocolat-danette-chocolat.php 
+RewriteRule ^recette-petits-biscuits-danette/?$ recette-petits-biscuits-danette.php 
+RewriteRule ^recette-profiteroles-danette-caramel/?$ recette-profiteroles-danette-caramel.php 
+RewriteRule ^recette-rochers-danette-chocolat/?$ recette-rochers-danette-chocolat.php 
+RewriteRule ^recette-semifreddo-danette-chocolat/?$ recette-semifreddo-danette-chocolat.php 
+RewriteRule ^recette-mouskoutchou-danette/?$ recette-mouskoutchou-danette.php 
+
+
+RewriteRule ^concours/?$ concours.php 
+RewriteRule ^hal-danette-w-frat-challenge/?$ hal-danette-w-frat-challenge.php
+RewriteRule ^hal-danette-ou-frat/?$ hal-danette-ou-frat.php 
+RewriteRule ^danette-summer-challenge/?$ danette-summer-challenge.php 
+RewriteRule ^concours-chichoupaschich/?$ concours-ChichOuPasChich.php 
+RewriteRule ^concours-flan-yvibri/?$ concours-flan-yvibri.php 
+RewriteRule ^benna-tooop/?$ benna-tooop.php 
+RewriteRule ^ramdan-benna-tooop/?$ ramdan-benna-tooop.php 
+
+
+RewriteRule ^a-propos/?$ a-propos.php 
+RewriteRule ^faq/?$ faq.php 
+RewriteRule ^contact/?$ contact.php 
+
+
+ErrorDocument 400 /404.php
+ErrorDocument 401 /404.php
+ErrorDocument 403 /404.php
+ErrorDocument 404 /404.php
+ErrorDocument 500 /404.php
+
+#AuthType Digest
+#AuthName "Protected by AskApache"
+#AuthDigestDomain /
+#AuthUserFile /home/danett07/public_html/.htpasswd
+#Require user test
+#Satisfy All
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php72” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php72 .php .php7 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

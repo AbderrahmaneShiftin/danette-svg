@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="69" height="68.612" viewBox="0 0 69 68.612">
+  <defs>
+    <linearGradient id="linear-gradient" x1="-0.061" y1="0.865" x2="1.14" y2="0.202" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e2dbd0" stop-opacity="0.718"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <path id="concour-timer-box-bg" d="M-17303.625,1544.684c-2.922-4.615-6.986-11.928-26.572-12.038s-26.477.384-34.113,10.233-3.539,38.9-3.369,39.637c2.275,9.5,6.123,19.644,38.605,18.665,22.613-.939,26.887-10.915,28.525-23.152S-17300.7,1549.3-17303.625,1544.684Z" transform="translate(17368.928 -1532.634)" fill="url(#linear-gradient)"/>
+</svg>

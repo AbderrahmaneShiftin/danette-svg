@@ -1,0 +1,357 @@
+@use "../custom" as *;
+.apropos-page {
+  background-image: url("../../assets/images/template/Danette-bg-About.jpg");
+  background-position: top center;
+  background-repeat: no-repeat;
+  .page-title {
+    min-height: 300px;
+    .title {
+      font-size: 4.5em;
+      color: #fff;
+      font-family: BlogScriptW00;
+    }
+  }
+  .page-rest-sections {
+    position: relative;
+    background-color: #ffffff;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: -100px;
+      width: 100%;
+      height: 210px;
+      background-image: url("../../assets/images/template/rest-bg.svg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      z-index: -1;
+    }
+
+    .apropos-intro {
+      background-image: url("../../assets/images/content/apropos-djurdjura-1.webp");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+      padding: 5rem 0;
+      position: relative;
+      &::after {
+        content: url("../../assets/images/content/vache-1.png");
+        display: block;
+        position: absolute;
+        bottom: -10%;
+        right: 10%;
+      }
+    }
+    .sub-title {
+      font-family: BlogScriptW00;
+      font-size: 3em;
+    }
+    p {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    #hlib-dzair {
+      background-image: url("../../assets/images/template/hlib-dzair-bg.svg");
+      background-position: right bottom;
+      background-repeat: no-repeat;
+      background-size: auto;
+      //padding: 8rem 0;
+      position: relative;
+      .danone-eco {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+      }
+    }
+  }
+
+  .timeline-histoire {
+    .item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      float: left;
+      .year {
+        font-size: 64px;
+        font-family: BlogScriptW00, sans-serif;
+      }
+      .text {
+      }
+    }
+  }
+
+  #chiffres {
+    background-image: url("../../assets/images/content/bg-chiffres-apropos-left.png"),
+      url("../../assets/images/content/bg-chiffres-apropos-right.png");
+    background-position: left, right;
+    background-repeat: no-repeat, no-repeat;
+    background-size: contain, contain;
+    .sub-title {
+      font-family: BlogScriptW00, sans-serif;
+      font-size: 3em;
+    }
+    .chiffres-container {
+      position: relative;
+      min-height: 400px;
+      min-width: 500px;
+      background-image: url("../../assets/images/template/chiffres-container-bg.svg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: contain;
+      .item {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        padding: 3rem;
+        .text {
+          font-weight: bold;
+          font-size: 1.5em;
+        }
+        .year {
+          font-family: BlogScriptW00, sans-serif;
+          font-size: 3em;
+        }
+      }
+      .item-1 {
+        background-image: url("../../assets/images/template/item-1.svg");
+        top: -20%;
+        left: 30%;
+      }
+      .item-2 {
+        background-image: url("../../assets/images/template/item-2.svg");
+
+        top: 20%;
+        right: 0;
+      }
+      .item-3 {
+        background-image: url("../../assets/images/template/item-3.svg");
+
+        bottom: -15%;
+        right: 30%;
+      }
+      .item-4 {
+        background-image: url("../../assets/images/template/item-3.svg");
+
+        left: -10%;
+        bottom: 30%;
+      }
+    }
+  }
+  #apropos-slider {
+    .sub-title {
+      font-family: BlogScriptW00;
+      font-size: 3em;
+    }
+    .slider-container {
+      padding-bottom: 7rem;
+      .carousel-mask {
+        //.carousel-inner {
+        // mask-image: url("../../assets/images/template/apropos-slider-mask.svg");
+        mask-image: url("../../assets/images/template/apropos-slider-mask-500.svg");
+        mask-repeat: no-repeat;
+        mask-size: auto;
+        mask-position: center;
+        -webkit-mask-image: url("../../assets/images/template/apropos-slider-mask-500.svg");
+        -webkit-mask-repeat: no-repeat;
+        -webkit-mask-size: contain;
+        -webkit-mask-position: center;
+
+        img {
+          max-height: 500px;
+          object-fit: cover;
+        }
+      }
+      .carousel-indicators {
+        bottom: -5rem;
+        .list-inline-item {
+          img {
+            mask-image: url("../../assets/images/template/carousel-indicator-mask.svg");
+            mask-repeat: no-repeat;
+            mask-size: contain;
+            mask-position: center;
+            -webkit-mask-image: url("../../assets/images/template/carousel-indicator-mask.svg");
+            -webkit-mask-repeat: no-repeat;
+            -webkit-mask-size: contain;
+            -webkit-mask-position: center;
+            display: flex;
+          }
+        }
+        .list-inline-item-active {
+          background-image: url("../../assets/images/template/carousel-indicator-active.svg");
+          background-position: center;
+          background-repeat: no-repeat;
+          background-size: contain;
+        }
+      }
+    }
+  }
+}
+@include media-breakpoint-down(xxl) {
+  #apropos-slider {
+    .carousel-control-prev,
+    .carousel-control-next {
+      width: auto;
+    }
+  }
+}
+@include media-breakpoint-down(lg) {
+  .apropos-page {
+    .page-title {
+      min-height: 280px;
+      .title {
+        font-size: 2.5em;
+      }
+    }
+    .page-rest-sections {
+      .apropos-intro {
+        background-image: url("../../assets/images/content/apropos-djurdjura-1.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover !important;
+        padding: 5rem 0;
+        position: relative;
+        &::after {
+          content: url("../../assets/images/content/vache-1.png");
+          display: block;
+          position: absolute;
+          bottom: -10%;
+          right: 0%;
+        }
+      }
+      #hlib-dzair {
+        background-image: url("../../assets/images/template/hlib-dzair-bg-mobile.svg");
+        background-position: center;
+
+        .danone-eco {
+          position: relative;
+        }
+      }
+    }
+
+    .contact-infos {
+      .left,
+      .right {
+        width: 100%;
+      }
+      .left {
+        h2 {
+          font-size: 2em;
+        }
+        .service-call {
+          bottom: 10%;
+        }
+      }
+      .right {
+        .map {
+          max-height: 310px;
+        }
+      }
+    }
+    .contact-form {
+      .form-call {
+        width: 100%;
+        height: 250px;
+        background-image: url("../../assets/images/template/form-call-bg.svg");
+        padding: 0 1rem;
+        .text-2 {
+          font-size: 1.5em;
+        }
+        img {
+          height: 150px;
+          margin-left: auto;
+          margin-right: auto;
+        }
+      }
+    }
+    #apropos-slider {
+      .slider-container {
+        .carousel-mask {
+          mask-size: contain;
+          -webkit-mask-size: contain;
+        }
+      }
+    }
+    #apropos-slider {
+      .slider-container {
+        .carousel-indicators {
+          bottom: -2rem;
+        }
+      }
+    }
+    #chiffres {
+      .chiffres-container {
+        min-height: 300px;
+        min-width: 300px;
+        .item {
+          padding: 2rem;
+          .text {
+            font-weight: bold;
+            font-size: 1em;
+          }
+          .year {
+            font-family: BlogScriptW00, sans-serif;
+            font-size: 2em;
+          }
+        }
+        .item-1 {
+          background-image: url("../../assets/images/template/item-1.svg");
+          top: -10%;
+          left: 30%;
+        }
+        .item-2 {
+          background-image: url("../../assets/images/template/item-2.svg");
+          top: 20%;
+          right: -10%;
+        }
+        .item-3 {
+          background-image: url("../../assets/images/template/item-3.svg");
+          bottom: -15%;
+          right: 30%;
+        }
+        .item-4 {
+          background-image: url("../../assets/images/template/item-3.svg");
+          left: -10%;
+          bottom: 30%;
+        }
+      }
+    }
+  }
+}
+@include media-breakpoint-up(lg) {
+  .apropos-page .page-rest-sections #hlib-dzair {
+    padding: 13rem 0 ;
+  }
+}
+
+@include media-breakpoint-down(md) {
+  .apropos-page {
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .apropos-page {
+    .page-rest-sections {
+      .apropos-intro {
+        background-image: url("../../assets/images/content/apropos-djurdjura-1.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover !important;
+        padding: 5rem 0;
+        position: relative;
+        &::after {
+          content: url("../../assets/images/content/vache-1.png");
+          display: block;
+          position: absolute;
+          bottom: -10%;
+          right: -35%;
+        }
+      }
+    }
+  }
+}

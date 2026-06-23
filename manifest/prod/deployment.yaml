@@ -1,0 +1,91 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: danette-algerie-prod
+  namespace: danette-algerie-prod
+  labels:
+     app: danette-algerie-prod
+spec:
+  replicas: 2
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 33%
+  revisionHistoryLimit: 5
+  selector:
+    matchLabels:
+      app: danette-algerie-prod
+  template:
+    metadata:
+      name:
+      labels:
+        app: danette-algerie-prod
+    spec:
+      affinity:
+        podAntiAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+          - labelSelector:
+              matchLabels:
+                app: danette-algerie-prod
+            topologyKey: kubernetes.io/hostname
+      containers:
+      - name: danette-algerie-prod
+        image: CHANGE-IMAGE-NAME
+        volumeMounts:
+          - name: danette-algerie-efs-uploads-pv
+            mountPath: /var/www/html/uploads
+        resources:
+          requests:
+            memory: 128Mi
+            cpu: 128m
+          limits:
+            memory: 1000Mi
+            cpu: 1000m
+        env:
+          - name: DB_USER
+            value: CHANGE-DBUSER-VALUE
+          - name: DB_PASSWORD
+            value: CHANGE-DBPASSWD-VALUE
+          - name: DB_NAME
+            value: CHANGE-DBNAME-VALUE
+          - name: DB_HOST
+            value: CHANGE-DBHOST-VALUE
+          - name: AWS_SES_PORT
+            value: "CHANGE-AWS_SES_PORT-VALUE"
+          - name: AWS_SES_USER
+            value: "CHANGE-AWS_SES_USER-VALUE"
+          - name: AWS_SES_HOST
+            value: "CHANGE-AWS_SES_HOST-VALUE"
+          - name: AWS_SES_SMTP_AUTH
+            value: "CHANGE-AWS_SES_SMTP_AUTH-VALUE"
+          - name: AWS_SES_KEY
+            value: "CHANGE-AWS_SES_KEY-VALUE"
+          - name: CONTACT_SEND_MAIL_FROM
+            value: "CHANGE-CONTACT_SEND_MAIL_FROM-VALUE"
+          - name: CONTACT_ADD_ADDRESS
+            value: "CHANGE-CONTACT_ADD_ADDRESS-VALUE"
+        ports:
+        - containerPort: 80
+        livenessProbe:
+          httpGet:
+            path: "/health.php"
+            port: 80
+            scheme: HTTP
+          initialDelaySeconds: 50
+          periodSeconds: 60
+          successThreshold: 1
+          timeoutSeconds: 5
+        readinessProbe:
+          httpGet:
+            path: "/health.php"
+            port: 80
+            scheme: HTTP
+          initialDelaySeconds: 30
+          periodSeconds: 15
+          successThreshold: 1
+          timeoutSeconds: 3
+      volumes:  
+      - name: danette-algerie-efs-uploads-pv
+        persistentVolumeClaim:
+           claimName: danette-algerie-efs-uploads-claim-01

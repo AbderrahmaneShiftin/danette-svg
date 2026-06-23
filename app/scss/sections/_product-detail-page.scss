@@ -1,0 +1,760 @@
+@use "../custom" as *;
+
+.bg-body.product-detail-page {
+  // background-image: url('../../assets/images/template/bg-body.png');
+  // background-image: url("../../assets/images/template/product-detail-page-top.png");
+  background-position: 80% top;
+  background-repeat: no-repeat;
+  background-size: auto;
+
+  background-color: #fff !important;
+
+  /*==========LG==============*/
+  #header {
+    //position: absolute;
+    position: fixed;
+    width: 100%;
+    z-index: 4;
+  }
+
+  .page-rest-sections {
+    z-index: 3;
+    position: relative;
+    //background-color: #fff;
+    background-image: url("../../assets/images/template/bg-page-rest-sections.png");
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: contain;
+    padding-top: 3rem;
+
+    #receipts {
+      //background-image: url("../../assets/images/template/bg-recettes-single.svg");
+      background-position: bottom;
+      background-repeat: no-repeat;
+      background-size: contain;
+
+      .pre-title {
+        font-weight: 600;
+        font-size: 1.2rem;
+
+        &::after {
+          content: "";
+          display: block;
+          text-align: center;
+          height: 1rem;
+          background: url("../../assets/images/template/sub-title.svg") center no-repeat;
+          margin: 1rem;
+          width: 100%;
+        }
+      }
+
+      .sub-title {
+        &::after {
+          background-image: none;
+        }
+      }
+    }
+
+    #home-products {
+      background-color: #fff;
+    }
+  }
+
+  .pt-10 {
+    padding-top: 10rem;
+  }
+
+  .pt-8 {
+    padding-top: 8rem;
+  }
+
+  .product-detail-left {
+    //  background-image: url("../../assets/images/template/product-detail-left.jpg");
+    background-position: left top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 580px;
+    position: fixed;
+    z-index: 0;
+    justify-content: end !important;
+
+    .all-products-link {
+      align-self: flex-start;
+      margin-left: 8rem;
+      background-image: url("../../assets/images/template/all-products-retour.png");
+      background-position: left bottom;
+      background-repeat: no-repeat;
+      background-size: contain;
+      font-weight: 600;
+      /******/
+      position: absolute;
+      top: 10rem;
+
+      img {
+        margin: 15px 2px 20px 0;
+      }
+    }
+
+    .single-product {
+      height: 60%;
+      margin-top: 1rem;
+    }
+
+    .list-group-horizontal {
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+    }
+
+    .current {
+      filter: drop-shadow(0 0.2rem 0.25rem rgba(0, 0, 0, 1));
+    }
+  }
+
+  .product-detail-right {
+    margin-left: 50%;
+
+    .small-title {
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+
+    .commander {
+      background-image: url("../../assets/images/template/bg-commande.png");
+      background-position: left;
+      background-repeat: no-repeat;
+      background-size: contain;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      font-weight: 600;
+    }
+
+    .tag {
+      background-color: $chocolat;
+      text-transform: uppercase;
+      font-weight: 600;
+      font-size: 1.2em;
+      padding: 0;
+      margin-left: 20px;
+      color: white;
+      width: max-content;
+      position: relative;
+
+      &::before {
+        background-color: $chocolat;
+        content: "";
+        display: block;
+        position: absolute;
+        left: -20px;
+        top: 0;
+        height: 100%;
+        width: 20px;
+        border-radius: 110px 0px 0px 110px / 75px 0px 0px 140px;
+      }
+
+      &::after {
+        background-color: $chocolat;
+        content: "";
+        display: block;
+        position: absolute;
+        right: -20px;
+        top: 0;
+        height: 100%;
+        width: 20px;
+        border-radius: 0px 110px 110px 0px / 0px 140px 75px 0px;
+      }
+    }
+
+    p {
+      font-size: 1.5em;
+    }
+
+    h3 {
+      font-weight: 600;
+      margin: 1rem 0;
+    }
+
+    .list-ingredients {
+      position: relative;
+      overflow-x: hidden;
+      margin-right: -3rem;
+
+      .bg-1-ingredient {
+        position: absolute;
+        right: 1rem;
+        top: 0;
+      }
+
+      .bg-2-ingredient {
+        // right: -5rem;
+        position: absolute;
+        width: 50%;
+        right: -20%;
+        bottom: 0;
+        background-image: url("../../assets/images/template/bg-spoon-chocolat.png");
+        background-position: -10% 80%;
+        background-repeat: no-repeat;
+        background-size: auto;
+        padding: 15% 0;
+      }
+
+      ul {
+        li {
+          list-style-image: none;
+          font-size: 1.2em;
+          font-weight: 600;
+          padding: 1rem 0;
+          /* display: flex;
+                    align-items: center;*/
+          background-image: url("../../assets/images/template/list-border.png");
+          background-repeat: no-repeat;
+          background-position: bottom left;
+
+          &::before {
+            content: "";
+            background-image: url("../../assets/images/template/check-list.png");
+            background-repeat: no-repeat;
+            display: inline-block;
+            width: 40px;
+            height: 25px;
+            margin-bottom: -5px;
+          }
+
+          span {
+            padding-left: 2.5rem;
+            font-weight: 400;
+            width: 75%;
+            display: block;
+          }
+        }
+      }
+    }
+
+    .tableau-valeurs-nutritionnelles {
+
+      // width: 90%;
+      thead {
+        tr {
+          background-image: url("../../assets/images/template/thead-border.png");
+        }
+      }
+
+      tr {
+        font-size: 1.2em;
+        color: $danette-blue;
+        font-weight: 600;
+        background-image: url("../../assets/images/template/list-border.png");
+        background-repeat: repeat-x;
+        background-position: bottom left;
+        background-size: contain;
+
+        td {
+          border: none;
+          padding: 1rem;
+        }
+
+        td:nth-child(2) {
+          text-align: center;
+        }
+      }
+
+      tr.last {
+        background-image: url("../../assets/images/template/thead-border.png");
+      }
+
+      tbody>tr:nth-of-type(even) {
+        background-color: #d9ecf8;
+      }
+    }
+
+    .allergenes {
+      .card {
+        padding: 10px 4px;
+        background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='50' ry='50' stroke='rgb(211,211,211)' stroke-width='5' stroke-dasharray='9%2c 20' stroke-dashoffset='6' stroke-linecap='round'/%3e%3c/svg%3e");
+        border-radius: 50px;
+        border: none;
+
+        .card-body {
+          text-align: center;
+
+          span {
+            font-size: 1.5em;
+          }
+        }
+      }
+
+      .btn-cal {
+        display: flex;
+        background-color: #26d886;
+        color: #fff !important;
+        align-items: center;
+        font-weight: 600;
+        height: 75px;
+        width: 275px;
+        margin: 0 auto 1rem;
+        box-shadow: 0px 10px 26px 0px rgba(38, 216, 134, 0.25);
+        -webkit-box-shadow: 0px 10px 26px 0px rgba(38, 216, 134, 0.25);
+        -moz-box-shadow: 0px 10px 26px 0px rgba(38, 216, 134, 0.25);
+
+        &:hover {
+          box-shadow: 0px 10px 26px 0px rgba(38, 216, 134, 0.75);
+          -webkit-box-shadow: 0px 10px 26px 0px rgba(38, 216, 134, 0.75);
+          -moz-box-shadow: 0px 10px 26px 0px rgba(38, 216, 134, 0.75);
+        }
+
+        .div-1 {
+          margin-right: 10px;
+        }
+
+        .div-2 {
+          text-align: left;
+          line-height: 1em;
+
+          .big {
+            font-size: 1.3em;
+            display: inline-block;
+            letter-spacing: 3px;
+          }
+        }
+      }
+
+      .btn-form {
+        background-color: #194a88;
+        color: #fff !important;
+        align-items: center;
+        font-weight: 600;
+        height: 75px;
+        width: 275px;
+        margin: auto;
+        box-shadow: 0px 10px 26px 0px rgba(25, 74, 136, 0.25);
+        -webkit-box-shadow: 0px 10px 26px 0px rgba(25, 74, 136, 0.25);
+        -moz-box-shadow: 0px 10px 26px 0px rgba(25, 74, 136, 0.25);
+
+        &:hover {
+          box-shadow: 0px 10px 26px 0px rgba(25, 74, 136, 0.75);
+          -webkit-box-shadow: 0px 10px 26px 0px rgba(25, 74, 136, 0.75);
+          -moz-box-shadow: 0px 10px 26px 0px rgba(25, 74, 136, 0.75);
+        }
+      }
+    }
+
+    .faq {
+      .accordion-item:first-child {
+        background-image: url("../../assets/images/template/thead-border.png"),
+          url("../../assets/images/template/thead-border.png");
+        background-repeat: no-repeat, no-repeat;
+        background-position: top left, bottom left;
+        background-size: contain, contain;
+      }
+
+      .accordion-item {
+        background-image: url("../../assets/images/template/thead-border.png");
+        background-repeat: no-repeat;
+        background-position: bottom left;
+        background-size: contain;
+        background-color: #fff;
+        border: 0;
+
+        .accordion-button {
+          background-color: transparent;
+          font-size: 1.3rem;
+          font-weight: 600;
+          color: #194a88;
+
+          &::after {
+            background-image: url("../../assets/images/template/accordion-icon.svg");
+            background-size: 2.25rem;
+            width: 2.25rem;
+            height: 2.25rem;
+          }
+
+          &:focus {
+            box-shadow: none;
+          }
+        }
+
+        .accordion-button {
+          padding: 1.5rem 0 0rem 0.5rem;
+        }
+
+        .accordion-button.collapsed {
+          padding: 1.5rem 0 1.5rem 0.5rem;
+        }
+
+        .accordion-body {
+          padding: 1rem 1.25rem 2rem;
+        }
+      }
+    }
+  }
+}
+
+/******BG LEFT GOUTS ********/
+/*  .product-detail-left.chocolat {
+    background-image: none;
+    img.single-product {
+      background-image: url("../../assets/images/template/bg-detail-chocolat.png");
+      background-position: center;
+      background-size: contain;
+      background-repeat: no-repeat;
+      padding: 2rem;
+    }
+  }*/
+
+.bg-body.product-detail-page,
+.bg-body.product-detail-page.chocolat {
+  background-image: url("../../assets/images/template/product-detail-page-top-chocolat.png");
+
+  .product-detail-right {
+    .tag {
+      background-color: $chocolat;
+
+      &::before {
+        background-color: $chocolat;
+      }
+
+      &::after {
+        background-color: $chocolat;
+      }
+    }
+
+    .list-ingredients {
+      .bg-2-ingredient {
+        background-image: url("../../assets/images/template/bg-spoon-chocolat.png");
+      }
+    }
+  }
+}
+
+.bg-body.product-detail-page.banane {
+  background-image: url("../../assets/images/template/product-detail-page-top-banane.png");
+
+  .product-detail-right {
+    .tag {
+      background-color: $banane;
+
+      &::before {
+        background-color: $banane;
+      }
+
+      &::after {
+        background-color: $banane;
+      }
+    }
+
+    .list-ingredients {
+      .bg-2-ingredient {
+        background-image: url("../../assets/images/template/bg-spoon-banane.png");
+      }
+    }
+  }
+}
+
+.bg-body.product-detail-page.caramel {
+  background-image: url("../../assets/images/template/product-detail-page-top-caramel.png");
+
+  .product-detail-right {
+    .tag {
+      background-color: $caramel;
+
+      &::before {
+        background-color: $caramel;
+      }
+
+      &::after {
+        background-color: $caramel;
+      }
+    }
+
+    .list-ingredients {
+      .bg-2-ingredient {
+        background-image: url("../../assets/images/template/bg-spoon-caramel.png");
+      }
+    }
+  }
+}
+
+.bg-body.product-detail-page.chocolat-blanc {
+  background-image: url("../../assets/images/template/product-detail-page-top-chocolat-blanc.png");
+
+  .product-detail-right {
+    .tag {
+      background-color: $chocolat-blanc;
+
+      &::before {
+        background-color: $chocolat-blanc;
+      }
+
+      &::after {
+        background-color: $chocolat-blanc;
+      }
+    }
+
+    .list-ingredients {
+      .bg-2-ingredient {
+        background-image: url("../../assets/images/template/bg-spoon-chocolat-blanc.png");
+      }
+    }
+  }
+}
+
+.bg-body.product-detail-page.fruits-rouges {
+  background-image: url("../../assets/images/template/product-detail-page-fruits-rouges.png");
+
+  .product-detail-right {
+    .tag {
+      background-color: $fruits-rouges;
+
+      &::before {
+        background-color: $fruits-rouges;
+      }
+
+      &::after {
+        background-color: $fruits-rouges;
+      }
+    }
+
+    .list-ingredients {
+      .bg-2-ingredient {
+        background-image: url("../../assets/images/template/bg-spoon-fruits-rouges.png");
+      }
+    }
+  }
+}
+
+.bg-body.product-detail-page.noisette {
+  background-image: url("../../assets/images/template/product-detail-page-top-noisette.png");
+
+  .product-detail-right {
+    .tag {
+      background-color: $noisette;
+
+      &::before {
+        background-color: $noisette;
+      }
+
+      &::after {
+        background-color: $noisette;
+      }
+    }
+
+    .list-ingredients {
+      .bg-2-ingredient {
+        background-image: url("../../assets/images/template/bg-spoon-noisette.png");
+      }
+    }
+  }
+}
+
+.bg-body.product-detail-page.vanille {
+  background-image: url("../../assets/images/template/product-detail-page-top-vanille.png");
+
+  .product-detail-right {
+    .tag {
+      background-color: $vanille;
+
+      &::before {
+        background-color: $vanille;
+      }
+
+      &::after {
+        background-color: $vanille;
+      }
+    }
+
+    .list-ingredients {
+      .bg-2-ingredient {
+        background-image: url("../../assets/images/template/bg-spoon-vanille.png");
+      }
+    }
+  }
+}
+
+.bg-body.product-detail-page.mangue {
+  background-image: url("../../assets/images/template/product-detail-page-top-mangue.png");
+
+  .product-detail-right {
+    .tag {
+      background-color: $mangue;
+
+      &::before {
+        background-color: $mangue;
+      }
+
+      &::after {
+        background-color: $mangue;
+      }
+    }
+
+    .list-ingredients {
+      .bg-2-ingredient {
+        background-image: url("../../assets/images/template/bg-spoon-mangue.png");
+      }
+    }
+  }
+}
+
+.bg-body.product-detail-page.fraise {
+  background-image: url("../../assets/images/template/product-detail-page-top-fraise.png");
+
+  .product-detail-right {
+    .tag {
+      background-color: $fraise;
+
+      &::before {
+        background-color: $fraise;
+      }
+
+      &::after {
+        background-color: $fraise;
+      }
+    }
+
+    .list-ingredients {
+      .bg-2-ingredient {
+        background-image: url("../../assets/images/template/bg-spoon-fraise.png");
+      }
+    }
+  }
+}
+
+.bg-body.product-detail-page.amande {
+  background-image: url("../../assets/images/template/product-detail-page-top-amande.png");
+
+  .product-detail-right {
+    .tag {
+      background-color: $amande;
+
+      &::before {
+        background-color: $amande;
+      }
+
+      &::after {
+        background-color: $amande;
+      }
+    }
+
+    .list-ingredients {
+      .bg-2-ingredient {
+        background-image: url("../../assets/images/template/bg-spoon-amande.png");
+      }
+    }
+  }
+}
+
+/******BG LEFT GOUTS ********/
+@include media-breakpoint-up(lg) {
+  .bg-body.product-detail-page {
+
+    .product-detail-left {
+
+      height: 670px;
+    }
+  }
+
+}
+
+@include media-breakpoint-down(lg) {
+  #product-detail {
+    overflow-x: hidden;
+  }
+
+  .bg-body.product-detail-page {
+    #header {
+      //position: absolute;
+      position: relative;
+    }
+
+    .product-detail-left {
+      background-position: 0 -5rem;
+      height: 50vh;
+    }
+
+    .pt-8 {
+      padding-top: 0rem;
+    }
+
+    .product-detail-right {
+      margin-left: 0;
+
+      .list-ingredients {
+        .bg-1-ingredient {
+          width: 30%;
+        }
+
+        .bg-2-ingredient {
+          width: 50%;
+          background-position: -5% 80%;
+        }
+      }
+    }
+
+    .pt-10 {
+      padding-top: 0;
+    }
+  }
+
+  .sub-title {
+    &::after {
+      display: none;
+    }
+  }
+
+  .bg-body.product-detail-page {
+    .product-detail-left {
+      padding: 0 15px !important;
+    }
+  }
+
+  .bg-body.product-detail-page {
+    .product-detail-left {
+      .all-products-link {
+        position: absolute;
+        top: 1rem;
+      }
+    }
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  .bg-body.product-detail-page {
+    #header {
+      //position: absolute;
+      position: relative;
+    }
+
+    .product-detail-left {
+      position: relative;
+      background-position: 0 -5rem;
+      height: 460px;
+    }
+  }
+}
+
+@media (min-width: 767.98px) and (max-width: 1199.98px) {
+  .bg-body.product-detail-page {
+    #product-detail {
+      .product-detail-left {
+        position: fixed !important;
+      }
+
+      .product-detail-right {
+        margin-left: 50%;
+      }
+    }
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .bg-body.product-detail-page {
+    .product-detail-left {
+      .all-products-link {
+        position: relative;
+        top: 0;
+      }
+    }
+  }
+}

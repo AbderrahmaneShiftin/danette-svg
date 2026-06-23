@@ -1,0 +1,105 @@
+@use "../custom" as *;
+
+/*.bg-fondu-choco {
+    // background-image: url('../../assets/images/template/bg-fondu-choco.png');
+    background-image: url('../../assets/images/template/bg-fondu-choco.webp');
+    background-position: 0% -60%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    transition: all 5s;
+    visibility: hidden;
+}*/
+
+#home-hero {
+  margin-bottom: 2rem;
+  .bg-hero-pot-danette-2 {
+    background-image: url("../../assets/images/template/bg-hero-fondu.png");
+    //background-position: top right;
+    background-position: 80% 20%;
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 100%;
+    right: 0;
+    position: absolute;
+  }
+  .bg-hero-pot-danette {
+    position: absolute;
+    background-image: url("../../assets/images/template/bg-hero-pot-danette.svg");
+    background-position: center;
+    background-repeat: no-repeat;
+    display: block;
+    height: 100%;
+    width: 100%;
+    top: -40px;
+    left: -2%;
+    opacity: 0;
+    /* transition: all 2s ease;*/
+    /* transform: scale(1);*/
+  }
+  .mt--3 {
+    margin-top: -3rem;
+  }
+  .mr--3 {
+    margin-right: -3rem;
+  }
+}
+
+.bg-hero-fondu {
+  background-image: url("../../assets/images/template/bg-hero-fondu.png");
+  background-position: top right;
+  background-repeat: no-repeat;
+}
+
+@include media-breakpoint-only(lg) {
+  #home-hero {
+    .bg-hero-pot-danette {
+      top: -20px;
+      left: -2%;
+      background-size: contain;
+    }
+    .hero-fondu {
+      max-width: 70%;
+    }
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  .bg-fondu-choco {
+    background-image: url("../../assets/images/template/bg-fondu-choco-mobile.png");
+    background-size: auto;
+    background-position: 51% -7%;
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  #home-hero {
+    .bg-hero-pot-danette {
+      background-size: contain;
+    }
+    .hero-fondu {
+      width: 70%;
+    }
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  #home-hero {
+    .bg-hero-pot-danette {
+      transform: translate(70px);
+    }
+    .hero-fondu {
+      width: 100%;
+      transform: translate(120px);
+    }
+    .lead {
+      font-weight: bold;
+      color: #e6a558;
+      font-size: 1.5em;
+    }
+    .display-5 {
+      font-family: BlogScriptW00;
+      color: #fff;
+      font-size: 3em;
+    }
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="627" height="261.964" viewBox="0 0 627 261.964">
+  <defs>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.823" gradientTransform="translate(0 0)" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#60503d"/>
+      <stop offset="1" stop-color="#49332c"/>
+    </radialGradient>
+  </defs>
+  <path id="bg-receipt-1" d="M215.3,0C433.152,0,538.2-3.53,545.77,130.768S450.978,259.138,215.3,261.532C-2.988,263.2-81.225,266.172-80.839,130.768S-2.551,0,215.3,0Z" transform="translate(80.841 0.016)" fill="url(#radial-gradient)"/>
+</svg>

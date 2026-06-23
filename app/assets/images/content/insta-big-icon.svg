@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.412" height="153.648" viewBox="0 0 187.412 153.648">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" y1="0.008" x2="0.5" y2="0.998" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e09b3d"/>
+      <stop offset="0.3" stop-color="#c74c4d"/>
+      <stop offset="0.6" stop-color="#c21975"/>
+      <stop offset="1" stop-color="#7024c4"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" y1="-0.451" y2="1.462" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" y1="-1.396" y2="6.586" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="insta-big-icon" transform="translate(-927.777 -4365.092)">
+    <path id="Tracé_9708" data-name="Tracé 9708" d="M7.677,0c65.116,0,96.517-2.072,98.778,76.7s-28.334,75.293-98.778,76.7c-65.247.979-88.632,2.721-88.517-76.7S-57.44,0,7.677,0Z" transform="translate(1008.618 4365.108)" fill="#fff"/>
+    <g id="instagram" transform="translate(974 4391.434)">
+      <path id="Tracé_9708-2" data-name="Tracé 9708" d="M66.675,0H28.291A28.323,28.323,0,0,0,0,28.291V66.675A28.323,28.323,0,0,0,28.291,94.966H66.675A28.323,28.323,0,0,0,94.966,66.675V28.291A28.323,28.323,0,0,0,66.675,0ZM85.412,66.675A18.737,18.737,0,0,1,66.675,85.412H28.291A18.737,18.737,0,0,1,9.554,66.675V28.291A18.737,18.737,0,0,1,28.291,9.554H66.675A18.737,18.737,0,0,1,85.412,28.291V66.675Z" fill="url(#linear-gradient)"/>
+      <path id="Tracé_9709" data-name="Tracé 9709" d="M157.562,133a24.562,24.562,0,1,0,24.562,24.561A24.589,24.589,0,0,0,157.562,133Zm0,39.57a15.008,15.008,0,1,1,15.008-15.008A15.008,15.008,0,0,1,157.562,172.57Z" transform="translate(-110.079 -110.079)" fill="url(#linear-gradient-2)"/>
+      <circle id="Ellipse_27" data-name="Ellipse 27" cx="5.885" cy="5.885" r="5.885" transform="translate(66.207 17.22)" fill="url(#linear-gradient-3)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1268.32" height="759.388" viewBox="0 0 1268.32 759.388">
+  <defs>
+    <linearGradient id="linear-gradient" x1="-0.006" y1="0.744" x2="0.526" y2="0.212" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#dee8eb" stop-opacity="0.718"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <path id="hlib-dzair-bg-mobile" d="M316.572,80.809C493.553,360.187,695.78,228.759,695.78,586.239s-108.871,640.73-347.053,647.275S-16.262,857.854,1.675,586.239,139.591-198.568,316.572,80.809Z" transform="translate(0 694.827) rotate(-87)" fill="url(#linear-gradient)"/>
+</svg>

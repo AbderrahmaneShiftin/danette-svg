@@ -1,0 +1,48 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  annotations:
+    alb.ingress.kubernetes.io/group.name: gr2
+    alb.ingress.kubernetes.io/healthcheck-path: /
+    alb.ingress.kubernetes.io/healthcheck-port: traffic-port
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTP": 80}, {"HTTPS": 443}]'
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:eu-west-1:139053088520:certificate/5401571d-b486-4a07-8a86-f703214e9334
+    alb.ingress.kubernetes.io/load-balancer-attributes: idle_timeout.timeout_seconds=180
+    alb.ingress.kubernetes.io/load-balancer-name: alb-hive-prod-2
+    alb.ingress.kubernetes.io/scheme: internet-facing
+    alb.ingress.kubernetes.io/security-groups: sg-0b2a555896ae4067f
+    alb.ingress.kubernetes.io/subnets: subnet-01969da8dd83114e9, subnet-028d1acc15749a0fc, subnet-04f5fcc52cc558dd0
+    alb.ingress.kubernetes.io/success-codes: 200-399
+    alb.ingress.kubernetes.io/target-type: ip
+    kubernetes.io/ingress.class: alb
+    #alb.ingress.kubernetes.io/wafv2-acl-arn: arn:aws:wafv2:eu-west-1:139053088520:regional/webacl/WAF-prod/dc97c29e-c8b5-4f8a-975e-e50737753d79
+    alb.ingress.kubernetes.io/tags: COSTMODEL=HIVE
+    alb.ingress.kubernetes.io/ssl-policy: ELBSecurityPolicy-TLS-1-2-2017-01
+  labels:
+    app: danette-algerie-prod
+    env: prod
+  name: danette-algerie-prod
+  namespace: danette-algerie-prod
+#  namespace: xxxxxxxxxxxx
+spec:
+  rules:
+  - host: danette-algerie.com
+    http:
+      paths:
+      - backend:
+          service:
+            name: danette-algerie-prod
+            port:
+              number: 80
+        path: /*
+        pathType: ImplementationSpecific 
+  - host: www.danette-algerie.com
+    http:
+      paths:
+      - backend:
+          service:
+            name: danette-algerie-prod
+            port:
+              number: 80
+        path: /*
+        pathType: ImplementationSpecific 

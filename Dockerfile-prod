@@ -1,0 +1,42 @@
+FROM 139053088520.dkr.ecr.eu-west-1.amazonaws.com/debian11-php8-3-apache2-4:latest
+
+ARG ARG_ENV
+ENV APP_ENV=$ARG_ENV
+
+RUN apt update -y
+RUN apt install npm -y
+
+## Add image configuration and scripts
+ADD config/run.sh /run.sh
+RUN chmod 755 /*.sh
+COPY --chown=www-data:www-data app/ /var/www/html
+COPY config/* /tmp/
+RUN chown -R www-data:www-data /var/www/html
+RUN mv /var/www/html/.env-${APP_ENV} /var/www/html/.env
+RUN mv /var/www/html/.htaccess-${APP_ENV} /var/www/html/.htaccess
+RUN  export $(cat /var/www/html/.env | xargs)
+
+COPY --chown=www-data:www-data config/health.php /var/www/html/health.php
+COPY --chown=www-data:www-data config/robots.txt /var/www/html/robots.txt
+
+RUN echo 'deb http://apt.newrelic.com/debian/ newrelic non-free' | tee /etc/apt/sources.list.d/newrelic.list
+RUN wget -O- https://download.newrelic.com/548C16BF.gpg | apt-key add -
+RUN apt-get update
+
+RUN DEBIAN_FRONTEND=noninteractive apt-get -y -qq install newrelic-php5
+RUN NR_INSTALL_KEY=eu01xxfa40e201d0a3f7f8888595a19ffc5bNRAL newrelic-install install
+
+RUN find /etc -type f -name newrelic.ini -exec sh -c ' \
+  sed -i -e "s/newrelic.license[[:space:]]=[[:space:]].*/newrelic.license = \"eu01xxfa40e201d0a3f7f8888595a19ffc5bNRAL\"/" {} \
+         -e "s/newrelic.appname[[:space:]]=[[:space:]].*/newrelic.appname = \"danette-algerie.com\"/" \
+         -e "s/;newrelic.daemon.app_connect_timeout =.*/newrelic.daemon.app_connect_timeout=15s/" \
+         -e "s/;newrelic.daemon.start_timeout =.*/newrelic.daemon.start_timeout=5s/" \
+         -e "s/;newrelic.labels =.*/newrelic.labels = \"appName:danette-algerie.com;Workload:danette-algerie.com-Workload\"/" \
+         -e "s/;newrelic.browser_monitoring.auto_instrument = true/newrelic.browser_monitoring.auto_instrument = true/" \
+         -e "s/;newrelic.transaction_tracer.enabled = true/newrelic.transaction_tracer.enabled = false/" \
+         -e "s/;newrelic.transaction_tracer.slow_sql = true/newrelic.transaction_tracer.slow_sql = false/" \
+         -e "s/;newrelic.distributed_tracing_enabled = true/newrelic.distributed_tracing_enabled = false/" \
+         -e "s/;newrelic.transaction_tracer.explain_enabled = true/newrelic.transaction_tracer.explain_enabled = false/" \
+  ' {} \; 2>/dev/null
+
+CMD ["/run.sh"]

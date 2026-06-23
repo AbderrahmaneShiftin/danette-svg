@@ -1,0 +1,52 @@
+ @use '../custom' as *;
+ body {
+     color: $secondary;
+     font-family: 'Bariol';
+ }
+ 
+ #header {
+     .navbar-nav {
+         .nav-link {
+             font-weight: bold;
+             color: $secondary;
+         }
+     }
+ }
+ 
+ #home-hero {
+     .lead {
+         font-weight: bold;
+         color: $danette-caramel;
+         font-size: 2.5em;
+         // text-shadow: 0px 3px 3px rgba(0, 0, 0, 1);
+     }
+     .display-5 {
+         font-family: BlogScriptW00;
+         color: $white;
+         font-size: 4em;
+     }
+ }
+ 
+ #home-products,
+ #receipts,
+ #home-challenges,
+ #home-social {
+     h2 {
+         font-family: BlogScriptW00;
+         color: $secondary;
+     }
+     .display-6 {
+         font-family: Bariol;
+         font-weight: bold;
+     }
+ }
+ 
+ @include media-breakpoint-only(lg) {
+     #home-products {
+         .product-choco {
+             .gout {
+                 font-size: 2em !important;
+             }
+         }
+     }
+ }

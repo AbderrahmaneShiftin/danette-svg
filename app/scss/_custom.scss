@@ -1,0 +1,40 @@
+// scss-docs-start gray-color-variables
+$white: #fff;
+$gray-100: #f8f9fa;
+$gray-200: #e9ecef;
+$gray-300: #dee2e6;
+$gray-400: #ced4da;
+$gray-500: #adb5bd;
+$gray-600: #6c757d;
+$gray-700: #495057;
+$gray-800: #343a40;
+$gray-900: #212529;
+$black: #000;
+// Danette colors
+$danette-gray: #d3d3d3;
+$danette-blue: #194a88;
+$danette-red: #d8262d;
+$danette-caramel: #e6a558;
+$danette-yellow: #ffce00;
+$chocolat: #884223;
+$banane: #ead786;
+$caramel: #db7722;
+$fruits-rouges: #d33d32;
+$chocolat-blanc: #ded1a1;
+$fraise: #c76967;
+$noisette: #735537;
+$vanille: #f4f0e5;
+$mangue: #f2ab2a;
+$amande: #F3CF9B;
+
+// primary & secondary
+$primary: $danette-red;
+$secondary: $danette-blue;
+//
+$navbar-light-toggler-collapsed-icon-bg: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='39.534' height='27.588' fill='#194a88' xmlns:v='https://vecta.io/nano'><path d='M.284 25.872c1.186 2.552 9.932 1.476 15.793 1.567s19.418-.414 21.686-.769 1.493-2.764.826-3.346-13.141-1.013-16.6-.719a109.39 109.39 0 0 1-15.017 0c-3.795-.393-7.875.716-6.688 3.267zm38.858-11.099c-1.142 2.572-8.977 1.415-14.838 1.608S4.65 15.73 2.376 15.415s-1.541-2.738-.884-3.331 12.828-.518 16.298-.284c4.198.27 8.412.197 12.598-.22 3.791-.459 9.896.621 8.755 3.194zM.221 3.683c1.173 2.593 10.371.83 16.608 1.14S35.71 5.84 38.137 5.57s.827-3.294.136-3.896-11.569-.699-15.266-.535A87.54 87.54 0 0 1 9.593.669C5.57.131-.954 1.09.221 3.683z'/></svg>");
+$navbar-light-toggler-no-collapsed: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='135.326' height='67.966' xmlns:v='https://vecta.io/nano'><path d='M135.326.558c-28.33 0-38.614 11.812-40.681 29.972s-20.608 41.258-52.917 36.9S.328 55.799.771 38.013 13.427 1.813.771.56 135.326.558 135.326.558z' fill='#194a88'/></svg>");
+$navbar-light-toggler-collapsed: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='135.326' height='67.966' xmlns:v='https://vecta.io/nano'><path d='M135.326.558c-28.33 0-38.614 11.812-40.681 29.972s-20.608 41.258-52.917 36.9S.328 55.799.771 38.013 13.427 1.813.771.56 135.326.558 135.326.558z' fill='#fff'/></svg>");
+$navbar-light-toggler-icon-bg: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='38.523' height='31.355' fill='#fff' xmlns:v='https://vecta.io/nano'><path d='M5.748 29.993c2.643.966 8.067-5.979 12.275-10.059S31.462 5.91 32.814 4.055s-.899-3.01-1.782-2.95-10.008 8.576-12.246 11.23c-3.292 3.778-6.84 7.326-10.619 10.619-2.961 2.406-5.062 6.075-2.419 7.039z'/><path d='M38.344 21.078c-1.142 2.572-8.977 1.415-14.838 1.608s-19.654-.651-21.928-.966-1.541-2.738-.884-3.331 12.828-.518 16.298-.284c4.198.27 8.412.197 12.598-.22 3.791-.459 9.896.621 8.755 3.194z' opacity='0'/><path d='M4.306 2.718c-.91 2.698 7.022 7.683 11.375 12.164s13.122 13.625 15.083 15.083 2.852-1.846 2.758-2.758-7.988-8.404-10.805-10.805c-3.404-2.918-6.578-6.092-9.496-9.496C10.644 3.768 5.216.019 4.306 2.718z'/></svg>");
+@import "../webfont/stylesheet.css";
+@import "../node_modules/bootstrap/scss/bootstrap.scss";
+@import "../node_modules/@glidejs/glide/src/assets/sass/glide.core";

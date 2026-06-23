@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2068.728" height="2063.358" viewBox="0 0 2068.728 2063.358">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e2dbd0" stop-opacity="0.718"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <path id="bg-home-challenges" d="M719.207,102.883c402.076,355.695,861.506,188.365,861.506,643.5s-247.34,815.758-788.454,824.091S-36.944,1092.193,3.805,746.381,317.131-252.811,719.207,102.883Z" transform="translate(0 617.634) rotate(-23)" fill="url(#linear-gradient)"/>
+</svg>

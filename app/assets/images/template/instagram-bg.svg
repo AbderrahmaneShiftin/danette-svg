@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.231" height="186.876" viewBox="0 0 258.231 186.876">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.799" y1="-0.082" x2="0.063" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e09b3d"/>
+      <stop offset="0.3" stop-color="#c74c4d"/>
+      <stop offset="0.6" stop-color="#c21975"/>
+      <stop offset="1" stop-color="#7024c4"/>
+    </linearGradient>
+    <clipPath id="clip-path">
+      <path id="Tracé_11726" data-name="Tracé 11726" d="M46.158,14.449C113.379,12.9,167.436,23.159,171.1,96.224S132.989,190.689,38.23,192.45c-87.768,1.229-119.194-24.242-119.07-96.226S-21.064,16,46.158,14.449Z" transform="translate(219.258 935.113)" fill="url(#linear-gradient)"/>
+    </clipPath>
+  </defs>
+  <g id="instagram-bg" transform="translate(-412.966 -1086.625)">
+    <path id="Tracé_11722" data-name="Tracé 11722" d="M46.158,14.449C113.379,12.9,167.436,23.159,171.1,96.224S132.989,190.689,38.23,192.45c-87.768,1.229-119.194-24.242-119.07-96.226S-21.064,16,46.158,14.449Z" transform="matrix(0.999, 0.035, -0.035, 0.999, 500.477, 1075.147)" opacity="0.948" fill="url(#linear-gradient)"/>
+    <g id="Groupe_de_masques_118" data-name="Groupe de masques 118" transform="matrix(0.999, 0.035, -0.035, 0.999, 313.986, 132.951)" clip-path="url(#clip-path)">
+      <g id="instagram" transform="matrix(0.985, 0.174, -0.174, 0.985, 253.818, 979.422)" opacity="0.077">
+        <path id="Tracé_9708" data-name="Tracé 9708" d="M96.3,0H40.863A40.909,40.909,0,0,0,0,40.863V96.3a40.909,40.909,0,0,0,40.863,40.863H96.3A40.909,40.909,0,0,0,137.168,96.3V40.863A40.91,40.91,0,0,0,96.3,0Zm27.064,96.3A27.064,27.064,0,0,1,96.3,123.369H40.863A27.064,27.064,0,0,1,13.8,96.3V40.863A27.064,27.064,0,0,1,40.863,13.8H96.3a27.064,27.064,0,0,1,27.064,27.064V96.3Z"/>
+        <path id="Tracé_9709" data-name="Tracé 9709" d="M168.477,133a35.476,35.476,0,1,0,35.477,35.476A35.517,35.517,0,0,0,168.477,133Zm0,57.154a21.677,21.677,0,1,1,21.677-21.677A21.677,21.677,0,0,1,168.477,190.154Z" transform="translate(-99.893 -99.893)"/>
+        <circle id="Ellipse_27" data-name="Ellipse 27" cx="8.501" cy="8.501" r="8.501" transform="translate(95.628 24.873)"/>
+      </g>
+    </g>
+  </g>
+</svg>

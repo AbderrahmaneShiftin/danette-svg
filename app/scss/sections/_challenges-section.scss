@@ -1,0 +1,343 @@
+@use "../custom" as *;
+#home-challenges {
+  background-image: url("../../assets/images/template/bg-home-challenges.svg");
+  background-repeat: no-repeat;
+  background-size: auto;
+  background-position: center 50%;
+  padding-bottom: 20rem;
+  .sub-title {
+    font-size: 4em;
+  }
+  .section-desc {
+    font-size: 1.5em;
+  }
+  .first-row {
+    background-image: url("../../assets/images/template/bg-receipts-light-1.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center right;
+  }
+  .bg-left {
+    position: relative;
+    .bg-left-img {
+      position: absolute;
+      display: block;
+      // top: -15%;
+      //top: -30px;
+      //left: 0;
+      top: -165px;
+      left: -100px;
+      z-index: 0;
+    }
+  }
+  .left {
+    position: relative;
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    .tag {
+      background-image: url("../../assets/images/template/bg-challenges-tag.svg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: auto;
+      color: #fff;
+      padding: 1rem 3rem;
+      margin-left: -3rem;
+      font-weight: bold;
+      transform: rotate(-10deg);
+    }
+    .title {
+      img.title-img {
+        height: 180px;
+        width: auto !important;
+        margin-left: 7rem;
+        margin-top: -4rem;
+      }
+    }
+    .sub-title-img {
+      padding: 1rem 2rem;
+    }
+    p {
+      color: #fff;
+      font-size: 1.3em;
+    }
+  }
+  .right {
+    display: flex;
+    align-items: center;
+    z-index: 9;
+    a {
+      display: block;
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      top: 0;
+      z-index: 5;
+    }
+    .video-play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 80px;
+      height: 80px;
+      transform: translate(-50%, -50%);
+    }
+    .modal-content {
+      align-items: center;
+      .btn-close-modal {
+        position: absolute;
+        top: -20px;
+      }
+    }
+    &:hover {
+      .video-play {
+        width: 85px;
+        height: 85px;
+        transform: scale(1.2), translate(-50%, -50%);
+        transition: all 1s ease;
+        animation: fadein 2s;
+      }
+      &::before {
+        transform: scale(1.2);
+        animation: ease 2s;
+      }
+    }
+    &::before {
+      content: "";
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      display: block;
+      margin-left: -3rem;
+      margin-top: -2rem;
+      padding: 10%;
+      background-image: url("../../assets/images/template/bg-image-receipt.svg");
+      background-size: contain;
+      background-repeat: no-repeat;
+      opacity: 1;
+      transition: all 1s ease;
+      z-index: 99;
+    }
+
+    .video-btn {
+      display: block;
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      top: 0;
+      z-index: 5;
+    }
+  }
+  .second-row {
+    // background: url("../../assets/images/template/bg-second-row-challenges.svg") center no-repeat;
+    .section-image {
+      margin-right: -2rem;
+      z-index: 1;
+      &::before {
+        content: "";
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        display: block;
+        margin-left: -3rem;
+        margin-top: -2rem;
+        padding: 10%;
+        background-image: url("../../assets/images/template/bg-image-receipt.svg");
+        background-size: contain;
+        background-repeat: no-repeat;
+        opacity: 0;
+        transition: all 1s ease;
+        z-index: 2;
+      }
+      .gout-image {
+        position: absolute;
+        bottom: -5px;
+        right: 0;
+        z-index: 2;
+      }
+      .tag, .tag-2 {
+        position: absolute;
+        top: 0;
+        left: 5%;
+        z-index: 3;
+        background-image: url(../../assets/images/template/bg-challenges-tag.svg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: auto;
+        color: #fff;
+        padding: 1rem 3rem;
+        margin-left: -3rem;
+        font-weight: bold;
+        transform: rotate(-10deg);
+      }
+      .tag-2 {
+        background-image: url(../../assets/images/template/bg-challenges-tag-2.svg);
+      }
+      .challenge-1 {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 12rem;
+        margin-top: -3rem;
+        background-image: url(../../assets/images/template/bg-receipt-1.svg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        color: white;
+        font-weight: bold;
+        transition: all 1s ease;
+        padding: 10%;
+        font-size: 1.5rem;
+      }
+      a {
+        display: block;
+        position: absolute;
+        height: 100%;
+        width: 100%;
+        top: 0;
+        z-index: 5;
+      }
+      &:hover {
+        &::before {
+          opacity: 1;
+          transition: all 1s ease;
+        }
+      }
+    }
+    .slick-prev::before {
+      content: url("../../assets/images/template/slick-prev-before.svg") !important;
+    }
+    .slick-next::before {
+      content: url("../../assets/images/template/slick-prev-after.svg") !important;
+    }
+    .see-more-challenges {
+      background: url("../../assets/images/template/bg-see-more-receipts-1.png")
+        center no-repeat;
+      text-align: left;
+      padding-left: 10%;
+      padding-top: 5%;
+      padding-bottom: 7%;
+      &:hover {
+        .red-arrow {
+          img {
+            transform: translateX(50%);
+            transition: all 1s ease;
+          }
+        }
+      }
+    }
+  }
+}
+
+/*****************/
+
+@include media-breakpoint-down(xxl) {
+  #home-challenges {
+    .bg-left {
+      .bg-left-img {
+        top: -45%;
+        left: -35%;
+      }
+    }
+    .left {
+      .title {
+        img {
+          width: 80%;
+        }
+      }
+    }
+  }
+}
+
+@include media-breakpoint-down(xl) {
+  #home-challenges {
+    .second-row {
+      .section-image {
+        .challenge-1 {
+          font-size: 1.3em;
+        }
+      }
+      .see-more-challenges {
+        background-size: contain;
+      }
+    }
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  #home-challenges {
+    .sub-title {
+      font-size: 3em;
+    }
+    .bg-left {
+        display: flex;
+justify-content: center;
+      .bg-left-img {
+        //top: 0%;
+        top: 15%;
+        left: -22%;
+        height: 405px;
+      }
+    }
+    .left {
+        max-width: 380px;
+      p {
+        font-size: 1em;
+      }
+    }
+  }
+}
+
+@include media-breakpoint-down(md) {
+  #home-challenges {
+    .sub-title {
+      font-size: 2em;
+    }
+    .bg-left {
+      .bg-left-img {
+        top: -20px;
+        left: 0;
+        height: auto;
+        transform: rotate(180deg);
+        width: 90%;
+      }
+    }
+    .left {
+      p {
+        font-size: 1em;
+      }
+    }
+    .second-row {
+      .see-more-challenges {
+        max-width: 200px;
+        margin: auto;
+      }
+    }
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  #home-challenges {
+    .bg-left {
+      .bg-left-img {
+        // top: -10px;
+        top: -95px;
+        left: -40vw;
+        height: 650px;
+        transform: rotate(180deg);
+        width: auto;
+        right: 0;
+      }
+    }
+    .left {
+      .title {
+        img {
+          width: 95%;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,221 @@
+$arial : 'Arial', 'Helvetica Neue', 'Helvetica', 'Gotham', sans-serif;
+
+$gris_c : #666666;
+$gris_f : #171717;
+
+$size : 14px; 
+$line-height: 20px;
+
+body {
+	font-family: $arial;
+	font-size: $size;
+	line-height: $line-height;
+	font-weight: 400;
+	color: black;
+}
+
+.clr {
+	clear:both;
+}
+
+a {
+	text-decoration:none;
+	color:inherit;
+}
+a:focus, a:visited, a:link, a:active {
+	text-decoration:none;
+	outline:none;
+}
+input:focus, input:visited, input:link, input:active, textarea:focus, textarea:visited, textarea:link, textarea:active, select:focus, select:visited, select:link, select:active {
+	text-decoration:none;
+	outline:none;
+	border: none;
+}
+
+
+/*****************************************************************************************************************************/
+
+.page {
+	width:1300px;
+	margin:auto;
+	.v-align {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		text-align: center;
+	}
+}
+
+/*****************************************************************************************************************************/
+
+nav.menu {
+	border-right: 2px solid #000;
+	float:left;
+	width: 20%;
+	ul li a {
+		background-color:#000;
+		color:#FFF;	
+		display:block;
+		padding: 10px 20px;
+		border:1px solid black;
+		text-align:center;
+		line-height: 20px;
+		margin-bottom: 5px;
+		margin-right: 10px;
+		&:hover {
+			background-color:#FFF;
+			border:1px solid #000;
+			color:#000;
+		}
+	}
+}
+
+.content {
+	width: 100%;
+	margin: 30px auto;
+	padding: 20px 0;
+	.recherche {
+		display: inline-block;
+		input[type=text] {
+			background-color: white;
+			border: 1px solid #999;
+			color: black; 
+			height: 28px;
+			line-height: 28px;
+			padding: 0 10px;
+		}
+		input[type=submit] {
+			background-color: black;
+			color: white;
+			height: 30px;
+			line-height: 26px;
+			border: 1px solid black;
+			margin-left: 2px;
+			vertical-align: bottom;
+		}
+	}
+	.supp {
+		float: right;
+		text-decoration: underline;
+		margin: 10px 0 10px 10px; 
+	}
+	table {
+		width: 100%;
+		border-collapse: collapse;
+		tr {
+			th, td {
+				padding: 5px 10px;
+				border: 1px solid #999;
+			}
+			th {
+				background-color: #EEE;
+				font-weight: bold;
+			}
+		}
+		.tag {
+			background-color: #ffdeae;
+		}
+	}
+	h1 {
+		font-size: 18px;
+		line-height: 26px;
+		margin-bottom: 20px;
+		font-weight: bold;
+		text-transform: uppercase;
+		text-align: center;
+	}
+	.formulaire {
+		.group-input {
+			margin-bottom: 20px;
+			label {
+				display: block;
+				font-size: 12px;
+				margin-bottom: 4px;
+			}
+			input, select {
+				background: none;
+				border: 1px solid #999;
+				padding: 5px 10px;
+				line-height: 20px;
+				width: 200px;
+			}
+			select {
+				width: 220px;
+			}
+			.submit {
+				background-color: black;
+				color: white;
+				width: auto;
+				padding: 5px 20px;
+			}
+		}
+	}
+}
+
+.pagination {
+	text-align: center;
+	margin: 10px auto;
+	a {
+		display: inline-block;
+		height: 32px;
+		width: 32px;
+		border: 1px solid #999;
+		background-color: #eee;
+		color: black;
+		margin: 2px;
+		line-height: 32px;
+	}
+	.disabled {
+		cursor: none;
+		pointer-events: none;
+		opacity: .5; 
+	}
+}
+
+/*****************************************************************************************************************************/
+
+
+/*****************************************************************************************************************************/
+
+
+/*****************************************************************************************************************************/
+
+
+/*****************************************************************************************************************************/
+
+.file-wrapper {
+	cursor: pointer;
+	display: inline-block;
+	overflow: hidden;
+	position: relative;
+	top:6px;
+	height:20px;
+	input {
+		cursor: pointer;
+		font-size: 100px;
+		height: 100%;
+		filter: alpha(opacity=1);
+		-moz-opacity: 0.01;
+		opacity: 0.01;
+		position: absolute;
+		right: 0;
+		top: 0;
+	}
+	.button {
+		background: #333;
+		color: #fff;
+		cursor: pointer;
+		display: inline-block;
+		font-size: 11px;
+		font-weight: bold;
+		margin-right: 5px;
+		padding: 4px 18px;
+		text-transform: uppercase;
+	}
+}
+ 
+.control a {
+	margin:5px;
+	display:inline-block;
+}

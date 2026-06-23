@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1339" height="1169" viewBox="0 0 1339 1169">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_209" data-name="Rectangle 209" width="1339" height="1169" transform="translate(27 409)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="-0.006" y1="0.744" x2="0.526" y2="0.212" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#dee8eb" stop-opacity="0.718"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <g id="danone-djurdjura-bg" transform="translate(-27 -409)" clip-path="url(#clip-path)">
+    <path id="Tracé_11868" data-name="Tracé 11868" d="M422.639,108.757C658.918,484.76,928.9,307.877,928.9,788.994s-145.348,862.331-463.332,871.14S-21.71,1154.549,2.236,788.994,186.361-267.245,422.639,108.757Z" transform="translate(1853.325 779.764) rotate(103)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

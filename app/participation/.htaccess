@@ -1,0 +1,6 @@
+AuthType Digest
+AuthName "Protected by AskApache"
+AuthDigestDomain /participation/
+AuthUserFile /var/www/html/participation/.htpasswd
+Require user dan-adm
+Satisfy All

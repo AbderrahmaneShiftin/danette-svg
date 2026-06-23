@@ -1,0 +1,33 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: efs-folder-creation
+  namespace: danette-algerie-prod
+spec:
+  backoffLimit: 2
+  completions: 1
+  parallelism: 1
+  template:
+    metadata:
+      creationTimestamp: null
+    spec:
+      containers:
+      - image: 139053088520.dkr.ecr.eu-west-1.amazonaws.com/automated-operations:amazon-linux-2
+        name: efs-folder-creation
+        imagePullPolicy: IfNotPresent
+        command: ["/bin/bash", "-c"]
+        args:
+          - echo "...Mounting efs";
+            yum install amazon-efs-utils -y;
+            mkdir -p /mnt/efs;
+            mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2,noresvport fs-0ccbc0841fc59be8c.efs.eu-west-1.amazonaws.com:/ /mnt/efs;
+            echo "...Creating Folder";
+            mkdir -p /mnt/efs/eks-prod-danette-algerie/;
+            echo "...Changing ownership to folder";
+            chown -R 33:tape /mnt/efs/eks-prod-danette-algerie/;
+            sleep 20;
+        resources: {}
+        securityContext:
+          privileged: true
+      restartPolicy: Never
+status: {}

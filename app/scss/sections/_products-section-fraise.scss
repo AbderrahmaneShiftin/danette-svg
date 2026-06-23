@@ -1,0 +1,199 @@
+/** Autres gouts "fruits-rouges **/
+
+#home-products {
+  #fraise {
+    .product-choco {
+      padding-bottom: 3rem;
+      z-index: 0;
+      a {
+        text-decoration: none;
+      }
+      .bg-pot-image-choco {
+        position: absolute;
+        top: -30%;
+        height: 100%;
+        left: -2%;
+        width: 100%;
+        background-image: url("../../assets/images/template/bg-pot-image-fraise.png");
+        background-position: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+        opacity: 0;
+        transition: all 1s ease;
+      }
+      .box-bg-product-choco {
+        overflow: hidden;
+        position: absolute;
+        height: 65%;
+        width: 100%;
+        background-image: url("../../assets/images/template/bg-product-fraise.png");
+        background-position: center;
+        background-size: cover;
+        margin: auto;
+        z-index: -2;
+        border-radius: 40%/50%;
+        bottom: 0;
+        &::before {
+          content: "";
+          background-image: url("../../assets/images/template/effect-fraise-hover.png");
+          background-position: top;
+          background-repeat: no-repeat;
+          background-size: contain;
+          position: absolute;
+          top: -100%;
+          left: 5%;
+          z-index: -1;
+          //height: 0px;
+          height: 100%;
+          width: 100%;
+        }
+        &::after {
+          content: "";
+          background-image: url("../../assets/images/template/effect-fraise-default.png");
+          background-position: top;
+          background-repeat: no-repeat;
+          background-size: contain;
+          position: absolute;
+          //top: -60%;
+          //left: 0;
+          top: 10%;
+          left: 5%;
+          z-index: -1;
+          //height: 0px;
+          height: 100%;
+          width: 100%;
+        }
+      }
+      .pot-image {
+        transition: all 0.8s ease-in-out;
+        display: block;
+        position: relative;
+        z-index: 3;
+        /*  max-height: 230px;
+                width: auto !important;*/
+      }
+      .tag-reputation {
+        position: absolute;
+        top: 35%;
+        right: 20%;
+        background-image: url("../../assets/images/template/nouveau.svg");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        font-family: "Morning Font";
+        font-weight: lighter;
+        z-index: 5;
+        padding: 1rem;
+        width: 100px;
+      }
+
+      .tag {
+        margin-left: 3rem;
+        z-index: 1;
+        background-color: $fraise;
+        text-transform: uppercase;
+
+        padding: 0;
+
+        color: white;
+        width: max-content;
+        position: relative;
+        &::before {
+          background-color: $fraise;
+          content: "";
+          display: block;
+          position: absolute;
+          left: -20px;
+          top: 0;
+          height: 100%;
+          width: 20px;
+          border-radius: 110px 0px 0px 110px / 75px 0px 0px 140px;
+        }
+        &::after {
+          background-color: $fraise;
+          content: "";
+          display: block;
+          position: absolute;
+          right: -20px;
+          top: 0;
+          height: 100%;
+          width: 20px;
+          border-radius: 0px 110px 110px 0px / 0px 140px 75px 0px;
+        }
+      }
+      .gout {
+        margin-left: 3rem;
+        text-shadow: 0px 3px 3px rgba(0, 0, 0, 0.5);
+        font-size: 2.5em;
+      }
+      .cta-detail {
+        position: absolute;
+        left: 3rem;
+        bottom: -15px;
+        padding: 10px;
+        width: 40px;
+        height: 40px;
+        border-radius: 50px;
+        background-color: #fff;
+        box-shadow: -2px 2px 5px 0px rgba(0, 0, 0, 0.3);
+        -webkit-box-shadow: -2px 2px 5px 0px rgba(0, 0, 0, 0.3);
+        -moz-box-shadow: -2px 2px 5px 0px rgba(0, 0, 0, 0.3);
+        transition: width 1s, height 4s;
+        overflow: hidden;
+        .chevron-right {
+          display: block;
+          width: 20px;
+          height: 20px;
+          background-image: url("../../assets/images/template/chevron-right.svg");
+          background-repeat: no-repeat;
+          background-position: center;
+        }
+      }
+      &:hover {
+        .bg-pot-image-choco {
+          transform: scale(1.2);
+          opacity: 1;
+          transition: all 1s ease;
+          animation: fadein 2s;
+        }
+        .box-bg-product-choco {
+          &::before {
+            top: -5%;
+            transition: all 1s ease;
+            animation: fadein 2s;
+          }
+          &::after {
+            z-index: -5;
+            top: -150%;
+          }
+        }
+        .pot-image {
+          transform: scale(1.2);
+          filter: drop-shadow(0px 0px 10px #492a1f);
+        }
+        .gout-image {
+          animation: shake 1.5s;
+          animation-iteration-count: infinite;
+        }
+        .cta-detail {
+          width: 140px;
+          .chevron-right {
+            width: auto;
+            background-position: right 4px;
+            &::before {
+              content: "Plus de detail";
+              display: block;
+              margin-top: -2px;
+              padding-left: 10px;
+              color: $secondary;
+              font-style: normal;
+              animation: fadein 2s;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+/** Autres gouts **/

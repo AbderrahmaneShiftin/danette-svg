@@ -1,0 +1,33 @@
+LogFormat "%h %l %u %t \"%r\" %>s %b \"%{Referer}i\" \"%{User-agent}i\" \"%{X-Forwarded-For}i\"" combined_new
+<VirtualHost *:80>
+    # Set proper variables for header based on CDN request
+    SetEnvIf CloudFront-Forwarded-Proto https HTTPS_PROTO
+    RequestHeader set X-Forwarded-Proto "https" env=HTTPS_PROTO
+    AddType application/x-httpd-php .php
+
+    #RewriteEngine On
+    #RewriteCond %{HTTP:X-Forwarded-Proto} =http
+    #RewriteRule .* https://%{HTTP:Host}%{REQUEST_URI} [L,R=permanent]
+   
+    DocumentRoot /var/www/html/
+    <Directory /var/www/html/>
+        Options -Indexes +FollowSymLinks +MultiViews
+        
+        # AuthType Basic
+        # AuthName "Restricted Content"
+        # AuthUserFile /etc/apache2/.htpasswd
+        # Require valid-user
+       
+        AllowOverride All
+        Order Allow,Deny
+        Allow from all
+
+    </Directory>
+    
+        <files xmlrpc.php>       
+        order allow,deny       
+        deny from all     
+        </files>
+    
+     CustomLog /var/log/apache2/access.log combined_new
+</VirtualHost>

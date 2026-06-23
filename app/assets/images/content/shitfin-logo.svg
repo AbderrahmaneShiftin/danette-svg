@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18.21" height="23.629" viewBox="0 0 18.21 23.629">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.729" y1="-0.289" x2="-0.938" y2="5.451" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#77dde6"/>
+      <stop offset="1" stop-color="#9b55f6"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="1.249" y1="-2.077" x2="-0.419" y2="3.663" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="shitfin-logo" transform="translate(2797.844 49.525)">
+    <path id="Tracé_250" data-name="Tracé 250" d="M-2797.844-49.525v4.147h1.776v-2.371h14.658v2.371h1.776v-4.147Z" transform="translate(0)" fill="url(#linear-gradient)"/>
+    <path id="Tracé_251" data-name="Tracé 251" d="M-2796.564,109.234h16.93v-4.147h-1.776v2.371h-14.658v-2.371h-1.776v4.147Z" transform="translate(0 -135.13)" fill="url(#linear-gradient-2)"/>
+  </g>
+</svg>

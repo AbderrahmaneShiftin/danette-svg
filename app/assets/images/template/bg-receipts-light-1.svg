@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="664.125" height="562.503" viewBox="0 0 664.125 562.503">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e2dbd0" stop-opacity="0.718"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <path id="bg-receipts-light-1" d="M236.533,41.23c132.235,142.541,283.332,75.486,283.332,257.876S438.52,626.013,260.558,629.352-12.15,437.686,1.251,299.105,104.3-101.312,236.533,41.23Z" transform="matrix(0.07, -0.998, 0.998, 0.07, 0, 518.599)" fill="url(#linear-gradient)"/>
+</svg>

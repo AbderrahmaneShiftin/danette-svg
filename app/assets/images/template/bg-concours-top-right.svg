@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="901" height="529" viewBox="0 0 901 529">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_198" data-name="Rectangle 198" width="901" height="529" transform="translate(465)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#776013" stop-opacity="0.102"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.129"/>
+    </linearGradient>
+  </defs>
+  <g id="bg-concours-top-right" transform="translate(-465)" clip-path="url(#clip-path)">
+    <path id="Tracé_11717" data-name="Tracé 11717" d="M236.533,73.8c132.235,255.151,283.332,135.12,283.332,461.6s-81.345,585.167-259.307,591.145S-12.15,783.462,1.251,535.4,104.3-181.349,236.533,73.8Z" transform="translate(485 207.624) rotate(-71)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

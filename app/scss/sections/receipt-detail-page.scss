@@ -1,0 +1,397 @@
+@use "../custom" as *;
+
+.receipts-list {
+  background-image: url("../../assets/images/template/header-recette.jpg") !important;
+  background-position: top center;
+  background-repeat: no-repeat;
+  #header {
+    position: relative !important;
+    z-index: 9999;
+  }
+  .page-title {
+    min-height: 380px;
+    .title {
+      font-size: 4.5em;
+      color: #fff;
+      font-family: BlogScriptW00;
+      margin-top: 4rem;
+    }
+  }
+  .page-rest-sections {
+    position: relative;
+    background-color: #ffffff;
+    &::before {
+      content: "";
+      position: absolute;
+      top: -150px;
+      width: 100%;
+      height: 210px;
+      background-image: url("../../assets/images/template/rest-bg.svg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      z-index: -1;
+    }
+  }
+}
+.bg-body.receipt-detail-page {
+  #product-detail {
+    background-image: url("../../assets/images/template/bg-receipt-detail-top.svg");
+    background-position: top left;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: auto 95%;
+  }
+  .product-detail-left {
+    background-image: none;
+    padding-left: 6rem;
+    padding-top: 9rem;
+    height: 605px !important;
+    .all-products-link {
+      margin-left: 0;
+    }
+    .category-tag {
+      background-image: url("../../assets/images/template/bg-category-tag.svg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: contain;
+      padding: 2rem;
+    }
+    h1 {
+      font-weight: 600;
+    }
+    .see-social-media {
+      li {
+        &:hover {
+          filter: drop-shadow(0 0.2rem 0.25rem rgba(25, 74, 136, 0.3));
+          transform: scale(1.1);
+          transition: all 2s;
+        }
+      }
+    }
+    .used-product {
+      .used-product-title {
+        font-size: 1.3rem;
+      }
+      .used-product-image {
+        max-width: 100%;
+      }
+      &:hover {
+        .used-product-image {
+          transform: scale(1.1);
+          transition: all 0.5s;
+        }
+      }
+    }
+  }
+  .hero-receipt-video {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-image: url('../../assets/images/template/bg-hero-receipt-video.png');
+        background-position-x: 65%;
+        background-repeat: no-repeat;
+        background-size: contain;
+        */
+    padding-top: 20px;
+    .bg-hero-receipt-video {
+      position: absolute;
+      z-index: 0;
+      mix-blend-mode: multiply;
+      // height: 55%;
+      height: auto;
+      right: 7%;
+      transition: all 1s ease;
+      width: 50%;
+    }
+    .video-thumbnail {
+      z-index: 1;
+      width: 100%;
+    }
+    a {
+      display: block;
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      top: 0;
+      z-index: 5;
+    }
+    .video-play {
+      position: absolute;
+      width: 80px;
+      height: 80px;
+      z-index: 1;
+    }
+    .modal-content {
+      align-items: center;
+      .btn-close-modal {
+        position: absolute;
+        top: -20px;
+      }
+    }
+    &:hover {
+      .video-play {
+        width: 85px;
+        height: 85px;
+        transform: scale(1.2), translate(-50%, -50%);
+        transition: all 1s ease;
+        animation: fadein 2s;
+      }
+      &::before {
+        opacity: 1;
+        transform: scale(1.2);
+        animation: ease 2s;
+      }
+      .bg-hero-receipt-video {
+        transform: scale(1.1);
+        animation: ease 2s;
+      }
+    }
+    &::before {
+      content: "";
+      position: absolute;
+      height: 60%;
+      width: 40%;
+      display: block;
+      margin-left: -3rem;
+      margin-top: 3rem;
+      padding: 10%;
+      background-image: url("../../assets/images/template/bg-image-receipt.svg");
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      opacity: 0;
+      transition: all 1s ease;
+      z-index: 2;
+    }
+    .video-btn {
+      //display: block;
+      display: none;
+      position: absolute;
+      height: 80%;
+      width: 50%;
+      top: 0;
+      z-index: 5;
+    }
+  }
+  .border-20 {
+    -webkit-border-top-left-radius: 20px;
+    -webkit-border-top-right-radius: 20px;
+    -moz-border-radius-topleft: 20px;
+    -moz-border-radius-topright: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+  }
+  .receipt-list-ingredients {
+    padding-left: 100px;
+    padding-top: 10px;
+    background-image: url("../../assets/images/template/icon-ingredients.png"),
+      url("../../assets/images/template//border-left-receipt-sections.png");
+    background-position: 0 0, 45px 15px;
+    background-repeat: no-repeat, repeat-y;
+    background-size: auto, auto;
+    ul {
+      font-weight: 600;
+      .title {
+        font-size: 1.3rem;
+      }
+      li {
+        display: flex;
+        align-items: center;
+        list-style: none;
+        &::before {
+          content: "";
+          width: 5px;
+          height: 5px;
+          background-color: red;
+          border-radius: 50%;
+          margin-right: 10px;
+        }
+      }
+    }
+  }
+  .receipt-list-preparation {
+    padding-left: 100px;
+    padding-top: 10px;
+    background-image: url("../../assets/images/template/recette-preparation.png"),
+      url("../../assets/images/template//border-left-receipt-sections.png");
+    background-position: 0 0, 45px 15px;
+    background-repeat: no-repeat, repeat-y;
+    background-size: auto, auto;
+    ul {
+      font-weight: 600;
+      .title {
+        font-size: 1.3rem;
+      }
+      li {
+        list-style: none;
+        background-image: url("../../assets/images/template/check-list.png");
+        background-repeat: no-repeat;
+        background-size: auto;
+        background-position: left top;
+        padding-left: 40px;
+        margin-bottom: 1.3rem;
+      }
+    }
+  }
+  .page-rest-sections {
+    background-color: #fff;
+    //clip-path: circle(90.0% at 50% 100%);
+    background-image: none;
+    #receipts {
+      background-image: none;
+    }
+  }
+  .all-receipts {
+    // background-image: url('../../assets/images/template/all-receipts-header.png'), url('../../assets/images/template/all-receipts-header.svg');
+    background-image: none;
+    background-position: top;
+    background-repeat: no-repeat;
+    padding-top: 0;
+    #receipts {
+      h2 {
+        color: #fff;
+      }
+      .section-image {
+        &::before {
+          margin-left: 0rem;
+          margin-top: 0rem;
+        }
+      }
+    }
+    #home-products {
+      // background-image: url("../../assets/images/template/other-products-receipts.svg");
+      // background-position: center;
+      // background-repeat: no-repeat;
+      // background-size: auto;
+      padding-bottom: 5 rem;
+    }
+  }
+}
+
+@include media-breakpoint-up(lg) {
+  .bg-body.receipt-detail-page {
+    .product-detail-left {
+      height: 670px !important;
+    }
+    .product-detail-right {
+      .hero-receipt-video {
+        position: relative;
+        .video-thumbnail {
+          max-height: 500px;
+          width: auto !important;
+        }
+        .bg-hero-receipt-video {
+          width: auto;
+          height: 100%;
+        }
+        &::before {
+          width: 100%;
+          height: 100%;
+        }
+      }
+    }
+  }
+}
+@include media-breakpoint-down(lg) {
+  .receipts-list {
+    .page-title {
+      .title {
+        font-size: 2.5em;
+      }
+    }
+  }
+  .see-social-media {
+    flex-direction: column;
+    margin: 0 auto;
+  }
+
+  .bg-body.receipt-detail-page {
+    .hero-receipt-video {
+      margin-bottom: 30px;
+    }
+  }
+
+  .bg-body.receipt-detail-page {
+    .hero-receipt-video {
+      &::before {
+        height: 30%;
+        width: 80%;
+        margin-left: 0rem;
+        margin-top: 0rem;
+        padding: 0%;
+      }
+    }
+  }
+
+  .bg-body.receipt-detail-page {
+    .hero-receipt-video {
+      .bg-hero-receipt-video {
+        position: relative;
+        z-index: 0;
+        mix-blend-mode: multiply;
+        height: auto;
+        right: 0;
+        transition: all 1s ease;
+        left: 0;
+        height: 270px;
+        width: auto;
+        top: 0;
+        bottom: 0;
+      }
+    }
+  }
+
+  .bg-body.receipt-detail-page {
+    .hero-receipt-video {
+      .video-thumbnail {
+        position: absolute;
+        max-width: 300px;
+      }
+    }
+  }
+}
+
+@include media-breakpoint-down(lg) {
+  .bg-body.receipt-detail-page {
+    .product-detail-left {
+      height: 580px !important;
+      //position: fixed;
+    }
+  }
+}
+@media (min-width: 991.98px) and (max-width: 1199.98px) {
+  .bg-body.receipt-detail-page {
+    #product-detail {
+      .product-detail-left {
+        position: fixed !important;
+        .all-products-link {
+          margin-top: -2.5rem;
+        }
+      }
+      .product-detail-right {
+        margin-left: 50%;
+      }
+    }
+  }
+}
+@media (min-width: 767.98px) and (max-width: 1199.98px) {
+  .bg-body.receipt-detail-page {
+    #product-detail {
+      .product-detail-left {
+        position: fixed !important;
+      }
+      .product-detail-right {
+        margin-left: 50%;
+      }
+    }
+  }
+}
+
+@include media-breakpoint-down(sm) {
+  .bg-body.receipt-detail-page {
+    .product-detail-left {
+      height: 580px !important;
+    }
+  }
+}

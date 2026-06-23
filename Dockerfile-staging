@@ -1,0 +1,21 @@
+FROM 529418882016.dkr.ecr.eu-west-1.amazonaws.com/debian11-php8-3-apache2-4:latest
+
+ARG ARG_ENV
+ENV APP_ENV=$ARG_ENV
+
+RUN apt update -y
+RUN apt install npm -y
+
+## Add image configuration and scripts
+ADD config/run.sh /run.sh
+RUN chmod 755 /*.sh
+COPY --chown=www-data:www-data app/ /var/www/html
+COPY config/* /tmp/
+RUN chown -R www-data:www-data /var/www/html
+RUN mv /var/www/html/.env-${APP_ENV} /var/www/html/.env
+RUN mv /var/www/html/.htaccess-${APP_ENV} /var/www/html/.htaccess
+RUN  export $(cat /var/www/html/.env | xargs)
+
+COPY --chown=www-data:www-data config/health.php /var/www/html/health.php
+COPY --chown=www-data:www-data config/robots.txt /var/www/html/robots.txt
+CMD ["/run.sh"]

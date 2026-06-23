@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1371" height="658" viewBox="0 0 1371 658">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_184" data-name="Rectangle 184" width="1371" height="658" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.5" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#e2dbd0" stop-opacity="0.718"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <g id="Groupe_de_masques_111" data-name="Groupe de masques 111" clip-path="url(#clip-path)">
+    <path id="Tracé_11617" data-name="Tracé 11617" d="M250.371,120.4c139.971,416.244,299.908,220.43,299.908,753.038s-86.1,954.622-274.477,964.374S-12.861,1278.114,1.325,873.436,110.4-295.846,250.371,120.4Z" transform="translate(1716.692 137.426) rotate(96)" fill="url(#linear-gradient)"/>
+  </g>
+</svg>

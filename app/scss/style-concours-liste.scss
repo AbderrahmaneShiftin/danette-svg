@@ -1,0 +1,15 @@
+@use "custom";
+//IMPORT THE COMPONENTS
+@use "components/animation";
+@use "components/buttons";
+@use "components/mixins";
+@use "components/typography";
+//IMPORT THE SECTIONS
+@use "sections/navbar";
+//@use 'sections/hero-section';
+//@use "sections/contact-page";
+@use "sections/concours-liste";
+@use 'sections/challenges-section';
+@use 'sections/products-section';
+//@use "sections/social-section";
+@use "sections/footer";

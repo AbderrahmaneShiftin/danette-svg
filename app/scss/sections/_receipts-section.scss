@@ -1,0 +1,263 @@
+@use '../custom' as *;
+#receipts {
+    position: relative;
+    display: grid;
+    /* background: url('../../assets/images/template/bg-receipts-section-1.svg') left 20% no-repeat, url('../../assets/images/template/bg-receipts-section-2.svg') right 40% no-repeat, url('../../assets/images/template/bg-receipts-section-3.svg') right 90% no-repeat, url('../../assets/images/template/bg-receipts-section-4.svg') left 80% no-repeat;*/
+    #paralax-receipts {
+        position: absolute;
+        width: 90%;
+        height: 100%;
+        justify-self: center;
+        .receipts-section-1 {
+            position: absolute;
+            top: 20%;
+            left: 0;
+        }
+        .receipts-section-2 {
+            position: absolute;
+            top: 40%;
+            right: 0;
+        }
+        .receipts-section-3 {
+            position: absolute;
+            top: 90%;
+            right: 0;
+        }
+        .receipts-section-4 {
+            position: absolute;
+            top: 80%;
+            left: 0;
+        }
+    }
+    h2 {
+        font-size: 4.5rem;
+    }
+    .section-image {
+        margin-right: -2rem;
+        z-index: 1;
+        &::before {
+            content: "";
+            position: absolute;
+            height: 100%;
+            width: 100%;
+            display: block;
+            margin-left: -3rem;
+            margin-top: -2rem;
+            padding: 10%;
+            background-image: url("../../assets/images/template/bg-image-receipt.svg");
+            background-size: contain;
+            background-repeat: no-repeat;
+            opacity: 0;
+            transition: all 1s ease;
+        }
+        .gout-image {
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+        }
+        .cta-detail {
+            position: absolute;
+            left: 3rem;
+            bottom: -15px;
+            padding: 10px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            background-color: #fff;
+            box-shadow: -2px 2px 5px 0px rgba(0, 0, 0, 0.3);
+            -webkit-box-shadow: -2px 2px 5px 0px rgba(0, 0, 0, 0.3);
+            -moz-box-shadow: -2px 2px 5px 0px rgba(0, 0, 0, 0.3);
+            font-weight: bold;
+            transition: width 1s, height 4s;
+            overflow: hidden;
+            .chevron-right {
+                display: block;
+                width: 20px;
+                height: 20px;
+                background-image: url('../../assets/images/template/chevron-right.svg');
+                background-repeat: no-repeat;
+                background-position: center;
+                &::before {
+                    float: left;
+                }
+            }
+        }
+        &:hover {
+            &::before {
+                opacity: 1;
+                transition: all 1s ease;
+            }
+            .gout-image {
+                animation: shake 1.5s;
+                animation-iteration-count: infinite;
+            }
+            .receipt-1 {
+                background-image: url('../../assets/images/template/bg-receipt-1-hover.svg');
+            }
+            .receipt-1.receipt-yellow {
+                background-image: url('../../assets/images/template/bg-receipt-yellow.svg');
+                color: #49332C;
+            }
+            .receipt-1.receipt-yellow-2 {
+                background-image: url('../../assets/images/template/bg-receipt-yellow-2.svg');
+                color: #49332C;
+            }
+            .receipt-1.receipt-pink {
+                background-image: url('../../assets/images/template/bg-receipt-pink.svg');
+                color: #49332C;
+            }
+            .cta-detail {
+                width: 180px;
+                .chevron-right {
+                    width: auto;
+                    background-position: right 2px;
+                    &::before {
+                        content: "Découvrir la recette";
+                        display: block;
+                        margin-top: -2px;
+                        padding-left: 10px;
+                        color: $secondary;
+                        font-style: normal;
+                        animation: fadein 2s;
+                    }
+                }
+            }
+        }
+    }
+    .receipt-1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 12rem;
+        margin-top: -3rem;
+        background-image: url('../../assets/images/template/bg-receipt-1.svg');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        color: white;
+        font-size: 2rem;
+        font-weight: bold;
+        transition: all 1s ease;
+    }
+    .receipt-1.receipt-yellow {
+        background-image: url('../../assets/images/template/bg-receipt-yellow.svg');
+        color: #49332C;
+    }
+    .receipt-1.receipt-yellow-2 {
+        background-image: url('../../assets/images/template/bg-receipt-yellow-2.svg');
+        color: #49332C;
+    }
+    .receipt-1.receipt-pink {
+        background-image: url('../../assets/images/template/bg-receipt-pink.svg');
+        color: #49332C;
+    }
+    .section-desc {
+        background-image: url("../../assets/images/template/bg-receipts-light-1.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        margin-left: -2rem;
+        padding: 80px;
+        z-index: 0;
+    }
+    .second-row {
+        .section-image {
+            margin-right: 0;
+            .cta-detail {
+                bottom: 10px;
+            }
+        }
+        .receipt-1 {
+            padding: 10%;
+            font-size: 1.5rem;
+        }
+        .see-more-receipts {
+            background: url('../../assets/images/template/bg-see-more-receipts-1.png') center no-repeat;
+            &::after {
+                content: "";
+                background: url("../../assets/images/template/bg-see-more-receipts-2.png") center no-repeat;
+                height: 100%;
+                width: 100%;
+                display: block;
+                position: absolute;
+                top: 1rem;
+                z-index: -1;
+                transition: all 1s;
+            }
+            .red-arrow {
+                text-align: left;
+                margin-left: 4rem;
+                img {
+                    transform: translateX(0%);
+                    transition: all 1s;
+                }
+            }
+            .display-6 {
+                text-align: left;
+                margin-left: 4rem;
+            }
+            &:hover {
+                &::after {
+                    // animation: rotate-180 1s;
+                    transform: rotate(180deg);
+                }
+                .red-arrow {
+                    img {
+                        transform: translateX(50%);
+                    }
+                }
+            }
+        }
+    }
+}
+
+@include media-breakpoint-down(xl) {
+    #receipts {
+        .receipt-1 {
+            font-size: 1.5rem;
+        }
+        .second-row {
+            .receipt-1 {
+                font-size: 1.3rem;
+            }
+        }
+    }
+}
+
+@include media-breakpoint-down(lg) {
+    #receipts {
+        h2 {
+            font-size: 2.5em;
+        }
+        .second-row {
+            .see-more-receipts {
+                background-size: contain;
+                img {
+                    max-width: 75%;
+                }
+                &::after {
+                    background-size: contain;
+                }
+            }
+        }
+        .section-image {
+            .cta-detail {
+                width: 180px;
+                .chevron-right {
+                    width: auto;
+                    background-position: right 2px;
+                    &::before {
+                        content: "Découvrir la recette";
+                        display: block;
+                        margin-top: -2px;
+                        padding-left: 10px;
+                        color: $secondary;
+                        font-style: normal;
+                        animation: fadein 2s;
+                    }
+                }
+            }
+        }
+    }
+}
